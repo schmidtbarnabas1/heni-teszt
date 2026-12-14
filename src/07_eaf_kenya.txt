@@ -1,0 +1,127 @@
+@topic Fair play attitűd skála – magyar validáció, kenyai adaptáció (EAF-HU, EAF-KE)
+TF+ A kutatásban Boixadós (1995) Fair Play Attitűd Skálájának (EAF) kenyai adaptációját és magyarországi validációját végezték el.
+TF+ Az UNESCO (2022) kutatásában a magyar fiatalok 66%-a számolt be arról, hogy tanulmányai során rendszeresen éri vagy érte erőszak.
+TF- A sport jellemfejlesztő potenciálja minden körülmények között automatikusan érvényesül.
+TF+ A kenyai hallgatók – különösen a férfiak – nagyobb mértékben fogadták el a gamesmanship-et és a győzelem fontosságát.
+TF+ A magyar hallgatók körében hangsúlyosabb volt a játék öröme és a fair play elveinek követése.
+TF+ A magyar férfiaknál magasabb volt a durva játék és a csalás elfogadottsága, mint a kenyai férfiaknál.
+TF- A női válaszadóknál a durva játék és csalás faktorban szignifikáns különbség volt a két ország között.
+TF- A magyar mintában az életkor szignifikáns kapcsolatban állt mindhárom fair play faktorral.
+TF+ A kenyai mintában az életkor növekedésével csökkent a durva játék és csalás elfogadottsága.
+TF+ Az életkornak önmagában nincs érdemi magyarázó ereje a fair play attitűdökben, mert az effektusméret igen alacsony (R² < 0,01).
+TF+ A faktorok nem feleltek meg a normáleloszlásnak, ezért Mann–Whitney-próbát alkalmaztak.
+TF+ A nyílt csalás a kutatások szerint továbbra is elutasított viselkedésforma, míg a gamesmanship elfogadottsága nő.
+TF+ A lányok a kutatások szerint magasabb proszociális attitűdökkel rendelkeznek.
+TF+ A kosárlabdában és röplabdában a fair play értékeinek hangsúlya jellemzőbb, mint a labdarúgásban.
+TF- A 9–12 éves gyermekeknél a győzelemorientáció a legfőbb érték, a serdülőkorban pedig a játék öröme kerül előtérbe.
+TF+ Az országok közötti különbségek jelentős része elsősorban az aktív sportolók körében jelent meg.
+SC Hány egyetemista vett részt összesen a vizsgálatban?
+* 2090 (1278 kenyai és 812 magyar)
+- 1172
+- 762
+- 2009 (1009 kenyai és 1000 magyar)
+SC Mennyi volt a kenyai adaptáció Cronbach-α értéke?
+* 0,777
+- 0,772
+- 0,906
+- 0,915
+SC Mennyi volt a magyar verzió Cronbach-α értéke?
+* 0,772
+- 0,777
+- 0,896
+- 0,470
+SC Melyik faktorelemzési rotációt alkalmazták?
+* Varimax
+- Promax
+- Oblimin
+- Nem végeztek rotációt
+SC Mennyi volt a KMO mutató értéke?
+* 0,896
+- 0,777
+- 0,470
+- 0,988
+SC A három faktor az eredeti változók teljes varianciájának hány százalékát magyarázza?
+* 47,04%
+- 66%
+- 81%
+- 87%
+SC Milyen eljárással fordították le a kérdőívet magyarra?
+* Két független fordító, majd angol anyanyelvi szintű visszafordítás (back-translation)
+- Egyetlen gépi fordítás
+- Csak a szerzők fordították
+- Nem volt fordítás, angolul vették fel
+SC Milyen arányban szerepeltek férfiak a magyar mintában?
+* 18% férfi, 82% nő
+- 52,2% férfi, 47,8% nő
+- 66% férfi, 34% nő
+- 50% férfi, 50% nő
+SC Hány százalékuk sportol rendszeresen a megkérdezetteknek?
+* 87% (1830 fő)
+- 13% (260 fő)
+- 66%
+- 47%
+SC Melyik tudományterület volt a legnagyobb arányú a kenyai mintában?
+* Gazdaságtudomány (48%)
+- Egészségtudomány (81%)
+- Sporttudomány (19%)
+- Neveléstudomány (26%)
+SC Melyik elmélet szerint értelmezik az egyének saját viselkedésüket másokéhoz viszonyítva?
+* Festinger (1954) társas összehasonlítás elmélete
+- Tajfel és Turner (1979) szociális identitás elmélete
+- Elster (1989) kollektív cselekvés- és normateóriája
+- Rest (1986) modellje
+SC Melyik elmélet hangsúlyozza a csoporthoz tartozás érzését, a saját csoport iránti lojalitást és a másik csoport tiszteletét?
+* Tajfel és Turner (1979) szociális identitás elmélete
+- Festinger (1954) társas összehasonlítás elmélete
+- Eisenberg és Lennon (1983)
+- Duda és White (1992)
+SC Boixadós és mtsai (2004) 472 katalán fiú labdarúgónál milyen klímát találtak a sportszerű attitűdöket erősítőnek?
+* Feladatorientált környezet
+- Ego-orientált klíma
+- Autoriter edzői légkör
+- Versenyorientált légkör
+SC Melyik életkorban jelenik meg a győzelemorientáció és nő az etikátlan viselkedés elfogadottsága (Boixadós & Cruz, 2000)?
+* A serdülőkor kezdetén (13–14 év)
+- 9–12 éves korban
+- 6–8 éves korban
+- 18 év felett
+SC Ponseti és mtsai (2019) hány fős, milyen korú mintán vizsgálódtak?
+* 1333 fő, 10–15 éves gyermek sportolók
+- 1172 sportoló
+- 762 fiatal sportoló
+- 472 katalán labdarúgó
+MC Melyik a magyar–kenyai vizsgálatban azonosított három faktor?
+* gamesmanship és a győzelem fontossága
+* durva játék és csalás
+* fair play és játékélmény
+- szabályok tisztelete
+- taktikai csalás
+MC Mely tényezők befolyásolták a fair play attitűdöket a kutatás szerint?
+* kultúra (ország)
+* nem
+* sportolási szokások
+* sportág típusa (egyéni vagy csapatsport)
+* tanulmányi terület
+- testmagasság
+MC Mely hipotézisek szerepeltek a kutatásban?
+* az attitűdök szignifikánsan eltérnek Magyarország és Kenya között
+* a férfi és női válaszadók attitűdjei eltérnek
+* az aktívan sportolók attitűdjei különböznek a nem sportolókétól
+- az életkor erősen meghatározza az attitűdöt
+MC A csapatsportolóknál melyik faktorokban volt magasabb a magyar válaszadók értéke?
+* fair play és játékélmény
+* durva játék és csalás
+- gamesmanship és a győzelem fontossága
+MC Mely lépései voltak a kenyai adaptációnak?
+* hivatalos engedélyeztetés
+* szakmai bizottság értékelése
+* próbalekérdezés
+* véglegesítés a visszajelzések alapján
+- a skála tételeinek felére csökkentése
+FILL Az EAF [22|25|16] tételből áll; a magyar–kenyai kutatásban [három|négy|öt] faktort azonosítottak.
+FILL A magyar hallgatók átlagéletkora [20,9|23,6|21] év, a kenyaiaké [23,6|20,9|14,2] év volt.
+FILL A kenyai férfiak a [gamesmanship és győzelem fontossága|fair play és játékélmény|durva játék és csalás] faktorban, a magyar férfiak a [fair play és játékélmény|gamesmanship és győzelem fontossága] faktorban értek el magasabb pontszámot.
+FILL A magyar mintában a tudományterületek: egészségtudomány [81|48|19]% és sporttudomány [19|7|81]%.
+FILL A faktorok értékeit [0–100|1–5|0–10]-as skálára transzformálták; az országok összehasonlítására [Mann–Whitney-próbát|t-próbát|ANOVA-t] használtak.
+FILL A kenyai mintában az életkor és a gamesmanship faktor között [gyenge pozitív|erős negatív|nem volt] kapcsolat, a durva játék és csalás faktorral [nagyon gyenge negatív|erős pozitív] korreláció volt.
+FILL Eisenberg és Lennon (1983) szerint a magasabb [erkölcsi|fizikai|anyagi] fejlettségi szinten állók nagyobb valószínűséggel tanúsítanak [fair|agresszív|versengő] magatartást.

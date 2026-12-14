@@ -1,0 +1,81 @@
+@topic A sporttehetség tervrajza (összefoglaló diasor)
+TF- A „Bajnoknak születni kell!” állítás a diasor szerint a tehetség valóságát írja le.
+TF+ A genetikai determinizmus szerint a játékintelligencia és virtuozitás kizárólag a jó géneken múlik – ez gyakori, de hiányos feltételezés.
+TF+ A „környezeti mindenhatóság” túlzó optimizmus: eszerint egy botlábú gyerekből is csúcsfocistát nevelhet a megfelelő edző.
+TF+ A tehetség biológiai, pszichológiai és társadalmi faktorok komplex rendszere.
+TF+ A normaorientált szemlélet korlátja, hogy az osztályelső teljesítménye országos vagy nemzetközi szinten kevés lehet.
+TF+ A versenysportban elengedhetetlen az objektív, nemzetközi szintű kritériumérték.
+TF+ A diasor szerint Renzulli modelljének kritikája, hogy kizárólag intraperszonális tényezőkre fókuszál.
+TF+ Czeizel sorsfaktorában a biológiai sors befolyásolhatatlan.
+TF+ Czeizel szerint az önsorsrontás közvetlenül befolyásolható, és itt óriási szerepe van az edző/pedagógus értékközvetítésének.
+TF- A társadalmi sors (szegénység, rossz iskola, háború, inkompetens edző) egyáltalán nem befolyásolható.
+TF+ Heller modelljének legnagyobb újítása a sportoló aktív bevonása: a sportoló saját fejlesztési folyamatának tervezője.
+TF+ Ma már nem „vagy-vagy” a kérdés: a kutatások fókusza a genetika és a környezet kölcsönhatására és a célirányos fejlesztésre tolódott.
+TF+ A sporttehetség nem statikus állapot, amit meg kell találni, hanem dinamikus folyamat, amit fel kell építeni.
+TF- A pedagógusok és edzők feladata csupán a tehetségek szelekciója.
+SC A tehetségmodellek evolúciós mátrixa szerint melyik modellben NINCS szerepe a környezetnek?
+* Renzulli (klasszikus)
+- Mönks & Knoers (szociális)
+- Gagné (dinamikus)
+- Heller (pedagógiai)
+SC Melyik modell kiemelkedő újítása a „szociális háromszög”?
+* Mönks & Knoers
+- Piirto
+- Czeizel
+- Renzulli
+SC Melyik modell kiemelkedő újítása az érzelmi vonások hangsúlyozása, és a környezet „napfényként ható aspektusként” jelenik meg?
+* Piirto
+- Gagné
+- Heller
+- Mönks & Knoers
+SC Melyik modell kiemelkedő újítása a veleszületett vs. szerzett tehetség és a 10%-os szabály?
+* Gagné (dinamikus)
+- Czeizel (sorsfaktor)
+- Renzulli (klasszikus)
+- Heller (pedagógiai)
+SC Melyik modell fókusza a „tanítási tér és moderátorok”, a környezet pedig „szűrő és támogató közeg”?
+* Heller (pedagógiai)
+- Gagné (dinamikus)
+- Piirto (aspektusok)
+- Czeizel (sorsfaktor)
+SC Melyik modellben jelennek meg a makrotársadalmi hatások és a kiszámíthatatlanság?
+* Czeizel (sorsfaktor)
+- Renzulli
+- Heller
+- Mönks & Knoers
+SC Mi jellemzi Renzulli modelljében az átlagon felüli képességeket?
+* Magas szintű, specifikus adottságok (kezdetben főleg intelligencia, később motoros képességek)
+- Kizárólag a motoros képességek
+- A család és iskola támogatása
+- A sors befolyása
+SC Melyik sorstípusba tartoznak a balesetek, gyógyíthatatlan betegségek, korai halál?
+* Biológiai sors
+- Társadalmi sors
+- Önsorsrontás
+- Környezeti katalizátor
+SC Mit bizonyítanak a HERITAGE ikerkutatások és Bouchard (1995)?
+* A genetika determinálja a testmagasságot, izomrost-összetételt, ízületi mozgékonyságot
+- Az intelligencia teljesen öröklődik
+- A környezet mindenható
+- A sorsfaktor befolyásolhatatlan
+MC Melyek a tehetség kibontakozásának „modern trifektája”?
+* veleszületett adottságok (genetika)
+* környezeti támogatás
+* célirányos gyakorlás
+- sorsfaktor
+- szerencse
+MC Mely tényezők szűrik át Heller modelljében a tehetségfaktorokat (prediktorokat)?
+* nem kognitív személyiségjegyek (stresszkezelés, motiváció)
+* környezeti feltételek (családi klíma, instrukció minősége)
+- a sportág népszerűsége
+- a genetikai aspektus
+MC Mi tartozik a „környezeti támogatás” elemei közé a trifektában?
+* a család anyagi és érzelmi bázisa
+* a szakmai iránymutatás (edző, pedagógus)
+- több ezer órányi tudatos edzés
+- a motoros, mentális és kognitív alapok
+FILL A diasor szerint a tehetségmodellek az [1970|1950|1990]-es évektől kezdték feltérképezni a tehetség rendszerét.
+FILL Czeizel a korábbi modelleket integrálta ([4 belső + 4 külső|3 belső + 3 külső|2 belső + 2 külső] tényező), és beemelte a [tehetségvesztés|tehetségszelekció|tehetséggondozás] okait a SORS formájában.
+FILL A trifektában a célirányos gyakorlás [több ezer órányi|néhány órányi|évi egy] tudatos tanulás és [pszichomotoros|passzív|elméleti] edzés.
+FILL A pedagógusok feladata az adottságok folyamatos [transzformálása kompetenciává|szelekciója|rangsorolása].
+FILL A genetika önmagában [nem elég|elegendő]: a társadalmi háttér és a [gyakorlás|szerencse|testmagasság] aktiválja a potenciált.

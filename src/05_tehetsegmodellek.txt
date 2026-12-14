@@ -1,0 +1,177 @@
+@topic Tehetségmodellek
+TF+ A tehetségmodellek az 1970-es évektől jelentek meg, az intelligenciavizsgálatokat követően.
+TF+ Renzulli háromkörös modelljében a külső környezet nem jelenik meg befolyásoló tényezőként.
+TF- Renzulli modellje kiemelten tartalmazza a sport szempontjából fontos összetevőket és a család szerepét.
+TF+ Renzulli modelljében az átlagon felüli képesség még az intelligencia magas szintjét jelentette.
+TF+ A normaorientált szemlélet egy adott csoport eredményéhez viszonyít.
+TF+ A NETFIT® kritériumorientált, egészségközpontú fittségi tesztrendszer, amelyet 2014-ben vezettek be a köznevelésbe.
+TF- A NETFIT® normaorientált tesztrendszer, amely az osztályátlaghoz viszonyít.
+TF+ Élsport szinten a nemzetközi teljesítmény jelenik meg kritériumértékként.
+TF+ Tannenbaum (1983) a külső tényezők, köztük a véletlen szerepét is hangsúlyozta a tehetség kialakulásában.
+TF+ Mönks és Knoers a három környezeti tényező közül a családnak tulajdonította a legfontosabb szerepet.
+TF+ Piirto szerint a tehetségesek az átlagostól eltérő érzelmi jellemzőkkel rendelkeznek.
+TF+ Czeizel modellje szerint a sorsfaktor teszi lehetővé, hogy az adottságokból megvalósult tehetség váljon.
+TF- A sorsfaktor egyik összetevőjére sincs befolyásunk.
+TF+ Gagné a sporttehetséget inkább a szerzett (talented) képességek közé sorolja.
+TF+ Gagné DMGT 2.0 modellje szerint a természetes képességeknek a felső 10%-ban kell lenniük.
+TF+ Heller modellje szerint a tehetségfejlődés sosem lehet spontán, valakinek irányítania kell.
+TF- Ma már tudjuk, hogy az intelligencia öröklődik, és szoros összefüggés van a szülők és a gyermek intelligenciaszintje között.
+TF+ Ma elfogadott álláspont, hogy az öröklés, a környezet és a fejlesztés kölcsönhatásban vannak egymással (Pléh, 2002).
+TF+ A testmagasság, nem, testalkat, izomrost-összetétel és ízületi mozgékonyság genetikailag meghatározott tényezők.
+TF+ A családi támogatásban az erkölcsi támogatás talán még fontosabb, mint az anyagi.
+SC Mely három összetevő alkotja Renzulli (1978) háromkörös tehetségmodelljét?
+* Feladat iránti elkötelezettség, kreativitás, átlagon felüli képesség
+- Család, iskola, társak
+- Genetika, környezet, véletlen
+- Intelligencia, motoros képesség, akarat
+SC Mely három környezeti tényezővel egészítették ki Mönks és Knoers (1997) Renzulli modelljét?
+* Család, iskola, társak
+- Edző, egyesület, szövetség
+- Sors, véletlen, társadalom
+- Média, kultúra, vallás
+SC Mi Piirto piramismodelljének alapja?
+* A genetikai aspektus
+- A környezeti aspektus
+- A tehetségaspektus
+- A kognitív aspektus
+SC Mi található Piirto piramismodelljének csúcsán?
+* A tehetségaspektus (tehetség egy adott területen)
+- A genetikai aspektus
+- Az érzelmi aspektus
+- A véletlen
+SC Hogyan nevezzük Czeizel (2003) modelljét?
+* 2×4+1 faktoros („sorsfaktoros”) talentummodell
+- Háromkörös tehetségmodell
+- Differenciált adottság- és tehetségmodell (DMGT)
+- Hatékony tanítási környezet modell
+SC Ki dolgozta ki a „differenciált adottság- és tehetségmodellt” (DMGT)?
+* Gagné
+- Heller
+- Czeizel
+- Piirto
+SC Mit emel ki Gagné modellje a környezet szerepével kapcsolatban?
+* A katalizátorok szerepét
+- A sorsfaktort
+- A piramis csúcsát
+- A normaorientált szemléletet
+SC Hány alapvető adottságot különböztet meg Gagné (1999)?
+* Ötöt (intellektuális, kreatív, szociális érzékenység, motoros, egyéb)
+- Hármat
+- Négyet
+- Hatot
+SC Víg László tornaedző szerint hányszor kell egy elemet elvégezni a pontos kivitelezéshez?
+* Legalább kétezerszer
+- Legalább kétszázszor
+- Legalább tízezerszer
+- Legalább ötvenszer
+SC Ki vetette fel először 1895-ben az öröklés vs. környezet (nature vs. nurture) kérdését?
+* Sir Francis Galton
+- Jensen
+- Herrnstein és Murray
+- Ericsson
+SC Ki állította 1969-ben, hogy az intelligencia szintje öröklött?
+* Jensen
+- Galton
+- Pléh
+- Baker és Horton
+SC Melyik modell kapcsolódik a „hatékony tanítási környezethez”?
+* Heller (2008)
+- Gagné (2008)
+- Czeizel (2003)
+- Mönks és Knoers (1997)
+SC Mit jelent a HERITAGE vizsgálat rövidítése?
+* HEalth, RIsk factors, exercise Training, And GEnetics
+- Health, Endurance, Recovery, Intelligence, Talent, Age, Gender, Environment
+- Heredity Research In Talent And Gifted Education
+- Human Exercise and Training Genetics
+SC Kik végezték a HERITAGE öröklődésvizsgálatokat?
+* Bouchard és munkatársai (1995)
+- Baker és Horton (2004)
+- Ericsson (1993)
+- Rankinen és mtsai (2001)
+SC Egy testnevelő a Cooper-teszten az osztályátlaghoz (2850 m) viszonyítja a tanulókat. Milyen szemlélet ez?
+* Normaorientált
+- Kritériumorientált
+- Egészségorientált
+- Feladatorientált
+MC Melyek tartoznak Czeizel sorsfaktorának három része közé?
+* biológiai sors
+* önsorsrontás, betegségek
+* társadalmi sors
+- genetikai aspektus
+- feladat iránti elkötelezettség
+MC Melyek tartoznak Czeizel modelljének négy KÜLSŐ (környezeti) tényezője közé?
+* család
+* iskola
+* kortárscsoportok
+* társadalom
+- motivációs adottság
+- kreativitási adottság
+MC Melyek tartoznak Czeizel modelljének négy BELSŐ (adottság) tényezője közé?
+* általános értelmi adottság
+* speciális mentális adottságok
+* kreativitási adottság
+* motivációs adottság
+- kortárscsoportok
+- sors
+MC Mely aspektusok szerepelnek Piirto modelljében?
+* genetikai aspektus
+* érzelmi aspektus
+* kognitív aspektus
+* környezeti aspektus
+- sorsfaktor
+- katalizátor
+MC Mit tartalmaz Piirto modelljében a környezeti aspektus („napocskák”)?
+* otthon
+* iskola
+* közösség és kultúra
+* véletlen/lehetőség
+- izomrost-összetétel
+MC Gagné modelljében mi alapozza meg a tehetség kibontakozását és gondozását?
+* tanulás
+* edzés
+* gyakorlás
+- sors
+- öröklés kizárólag
+MC Melyek a környezeti KATALIZÁTOROK Gagné DMGT 2.0 modelljében?
+* kulturális, fizikai, társadalmi, családi miliő
+* személyek
+* oktatási szolgáltatások
+- motiváció
+- akarat
+MC Melyek az INTRAPERSZONÁLIS katalizátorok Gagné DMGT 2.0 modelljében?
+* fizikai
+* mentális
+* tudatosság
+* motiváció
+* akarat
+- oktatási szolgáltatások
+MC Melyek a nem kognitív személyiségkarakterisztikumok (moderátorok) Heller (2008) modelljében?
+* megküzdés a stresszel
+* teljesítménymotiváció
+* feladatszorongás
+* kontrollelvárások
+- családi klíma
+- az osztály klímája
+MC Melyek a környezeti feltételek (moderátorok) Heller (2008) modelljében?
+* családi tanulási környezet
+* családi klíma
+* az instrukció minősége
+* kritikus életesemények
+- teljesítménymotiváció
+- feladatszorongás
+MC Baker és Horton (2004) szerint melyek az ELSŐDLEGES befolyásoló faktorok?
+* velünk született adottságok (genetikai tényezők)
+* edzés
+* pszichológiai jellemzők
+- család, iskola, edző
+- edzéskörnyezet
+FILL Renzulli (1978) modelljében a feladat iránti elkötelezettség a sportban a [motivációt|kreativitást|intelligenciát] jelenti, a kreativitás pedig főként a [taktikai|állóképességi|erő] jellegű sportágakban fontos.
+FILL A [kritériumorientált|normaorientált] szemlélet egy mérhető kritériumértékhez, a [normaorientált|kritériumorientált] szemlélet egy csoport átlagához viszonyít.
+FILL A NETFIT® az állóképességet [ingafutással|Cooper-teszttel|úszással] méri; a tanuló az „egészségzónába”, a „fejlesztés szükséges” vagy a „[fokozott fejlesztés szükséges|elégtelen|kiváló]” zónába kerülhet.
+FILL Czeizel sorsfaktorában a szegénység, rossz iskola vagy nem megfelelő edző a [társadalmi|biológiai|önsorsrontó] sorshoz, a káros szenvedélyek az [önsorsrontáshoz|biológiai sorshoz|társadalmi sorshoz] tartoznak.
+FILL Gagné szerint a [tanulás|gyakorlás|edzés] az új ismeretek megszerzését, a [gyakorlás|tanulás|verseny] a megszerzett tudás elmélyítését jelenti.
+FILL Gagné különbséget tesz a veleszületett, angolul [gifted|talented|skilled], és a szerzett, angolul [talented|gifted|chosen] tehetség között.
+FILL Gagné DMGT 2.0 modelljében a természetes képességeknek és a kompetenciáknak egyaránt a felső [10|25|1]%-ba kell tartozniuk; a fejlődési folyamatra a [katalizátorok|moderátorok|prediktorok] hatnak.
+FILL Heller modelljében a tehetségfaktorokat [prediktoroknak|moderátoroknak|katalizátoroknak], a környezeti feltételeket [moderátoroknak|prediktoroknak|aspektusoknak] nevezzük.
+FILL Baker és Horton (2004) szerint a család, iskola, edző és edzéskörnyezet [másodlagos/szociokulturális|elsődleges|genetikai] tényezők.

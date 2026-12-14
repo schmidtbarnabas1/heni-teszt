@@ -1,0 +1,180 @@
+@topic Nemek és életkor – a pedagógia életkori kódja
+TF+ Az oktatás hatékonysága a tanuló belső kódjának megértésén alapul.
+TF+ Az intelligencia átlagában nincs rendszerszintű különbség a nemek között.
+TF- A nőknél több szürkeállomány, a férfiaknál nagyobb fehérállomány-arány jellemző a diasor szerint.
+TF+ A diasor szerint a nőknél a beszéd és beszédértés központja 18–23%-kal nagyobb.
+TF+ A rejtett kurrikulum azt jelenti, hogy a pedagógusok a társadalmi és nevelési szokások miatt tudat alatt eltérő szabályokat alkalmaznak a nemekre.
+TF+ A fiúk esetében az oktatók gyakran toleránsabbak a fokozott zajongással és a nyílt kommunikációval.
+TF- Óvodáskorban ajánlottak a sor- és váltóversenyek, mert ilyenkor már kialakult a csapatgondolkodás.
+TF+ Óvodáskorban a gyermek hamar elfárad, de rendkívül gyorsan regenerálódik.
+TF+ Kisiskoláskorban a balesetek csúcsa a 3. osztályban van.
+TF+ Kisiskoláskorban a gyermek vakon bízik az oktatóban, ezért tilos becsapni.
+TF+ Korai serdülőkorban a lányok érése korábban indul.
+TF+ Korai serdülőkorban a gyakori fáradtságérzetet a környezet tévesen lustaságnak minősíti.
+TF- A serdülőkori esetlenség a tehetség hiányát jelzi.
+TF+ Késői serdülőkorban a merev tekintélyelvűség lázadást szül.
+TF+ Ifjúkorban (17–24 év) a férfiak fizikai teljesítménye tovább nő, a nőké stagnál vagy visszaesik.
+TF+ Felnőttkorban a kondicionális képességekben férfi fölény van, de a koordinációban nincs eltérés.
+TF+ Időskorban a fizikai és intellektuális aktivitás, a helyes táplálkozás radikálisan kitolja a betegségek megjelenését.
+TF+ A nevelés nem egy életszakasz lezárása, hanem élethosszig tartó építkezés.
+SC Hány strukturális stációja van az élethosszig tartó tanulásnak a diasor szerint?
+* Hat
+- Négy
+- Öt
+- Nyolc
+SC Melyik életkor tartozik a kisiskoláskorhoz a diasor szerint?
+* 7–9 év
+- 3–6 év
+- 10–16 év
+- 6–12 év
+SC Melyik életkor tartozik az ifjúkorhoz?
+* 17–24 év
+- 10–16 év
+- 25–60 év
+- 14–18 év
+SC Mi a domináns motiváció óvodáskorban?
+* Játék
+- Dicséret
+- Kortárscsoport
+- Önállóság
+SC Mi a domináns motiváció kisiskoláskorban?
+* Dicséret
+- Játék
+- Élettapasztalat
+- Önállóság
+SC Mi a domináns motiváció serdülőkorban?
+* Kortárscsoport
+- Dicséret
+- Életminőség / egészség
+- Játék
+SC Mi a kritikus veszély kisiskoláskorban?
+* Csökkentértékűség(-érzés) – a meg nem felelés élménye
+- Baleset
+- Lázadás / zavar
+- Változásblokk
+SC Mi a kritikus veszély óvodáskorban?
+* Baleset (minimális veszélyérzet)
+- Krízis / drog
+- Bizonytalanság
+- Csökkentértékűség
+SC Mi az ideális pedagógia felnőttkorban?
+* Önirányítás
+- Utánzás / egyéni
+- Kreatív / sikerélmény
+- Non-formális / lassabb
+SC Melyik életszakaszra jellemző az egocentrikus gondolkodás („én és a labda”)?
+* Óvodáskor (3–6 év)
+- Kisiskoláskor (7–9 év)
+- Korai serdülőkor (10–12 év)
+- Ifjúkor (17–24 év)
+SC Melyik életszakasz címe: „A teljesítményorientált szivacs és a sérülékeny önkép”?
+* Kisiskoláskor (7–9 év)
+- Óvodáskor (3–6 év)
+- Késői serdülőkor (13–16 év)
+- Ifjúkor (17–24 év)
+SC Melyik életszakasz címe: „A pedagógusi tekintély hanyatlása és a csoportnyomás kezdete”?
+* Korai serdülőkor (10–12 év)
+- Késői serdülőkor (13–16 év)
+- Kisiskoláskor (7–9 év)
+- Ifjúkor (17–24 év)
+SC Mi a „serdülőkori esetlenség” oka a diasor ábrája szerint?
+* A testi növekedés és testarány-változás nő, a motoros koordináció romlik – a teljesítmény stagnál
+- A motiváció teljes hiánya
+- A túlzott edzésterhelés
+- A tehetség hiánya
+SC Mi a „meghosszabbodott kamaszkor” oka ifjúkorban?
+* A kitolt iskolai évek és a családi függés lassítja az önállósodást
+- A korai munkába állás
+- A túl korai sportág-kiválasztás
+- A hormonális változások hiánya
+SC Mikor van a szellemi és produktivitási csúcs a felnőttkorban?
+* 30–40 év között (kitolható)
+- 17–24 év között
+- 50–60 év között
+- 60 év felett
+SC Mi váltja fel az irányító „Tanárt” a felnőttoktatásban (andragógia)?
+* A „Tanácsadó” és a „Demokratikus Partner”
+- A „Szabályalkotó”
+- A „Konfliktuskezelő”
+- A „Parancsnok”
+SC Mikor kezdődik a motoros leépülés időskorban a diasor szerint?
+* 55+ év (az automatizált mozgások romlása 75+)
+- 40+ év
+- 65+ év
+- 85+ év
+SC A pedagógus szerepkörében melyik szakaszra igaz: „A direkt hatalom megtörik; a fókusz a tekintély kivívásán, a viharzó érzelmek és a csoportdinamika kezelésén van”?
+* Konfliktuskezelő / Moderátor
+- Irányító / Szabályalkotó
+- Tanácsadó / Facilitátor
+- Demokratikus partner
+MC Mi jellemzi a női agyat a diasor szerint?
+* nagyobb fehérállomány-arány (sűrűbb agyféltekék közti összeköttetés)
+* nagyobb hippokampusz
+* fő szervező elv: empátia és érzelemvezérelt működés
+- több szürkeállomány
+- csökkent empatikus gátlások versengés közben
+MC Mi jellemzi a férfi agyat a diasor szerint?
+* több szürkeállomány
+* fő szervező elv: rendszeralkotás, lényeglátás, problémamegoldás
+* csökkent empatikus gátlások versengés közben
+- nagyobb hippokampusz
+- 18–23%-kal nagyobb beszédközpont
+MC Mi jellemzi a lányok viselkedési dinamikáját?
+* érzelmi fókusz és kooperáció
+* általában jobb tanulmányi eredmények
+* kisebb nyílt konfliktusvágy
+- hierarchikus rivalizálás
+- nyílt versengés
+MC Mi jellemzi a fiúk viselkedési dinamikáját?
+* hierarchikus rivalizálás
+* dominancia megszerzése a csoportban
+* nyílt versengés
+- kisebb nyílt konfliktusvágy
+- klikkesedés, kiközösítés
+MC Mi alkalmazandó óvodáskorban?
+* utánzásos tanulás („nyusziugrás”, „pókjárás”)
+* individualizált/frontális formák
+* játékba integrált, rövid magyarázatok
+* cél a pozitív mozgás-attitűd kialakítása
+- sor- és váltóversenyek
+- túl korai sportág-kiválasztás
+MC Mi kerülendő óvodáskorban?
+* sor- és váltóversenyek
+* hosszú várakoztatás
+* túl korai sportág-kiválasztás
+* fiú–lány összehasonlítás
+- utánzásos tanulás
+MC Mi a javasolt pedagógiai stratégia kisiskoláskorban?
+* folyamatos sikerélmény biztosítása differenciálással
+* az utánzást felváltja a kreatív, önálló tanulás
+* „segítő” vagy felelős szerepkör adása
+- a csontok és inak maximális terhelése
+- szigorú tekintélyelvűség
+MC Mi jellemzi a korai serdülőkori lányok csoportdinamikáját?
+* klikkesedés
+* kiközösítés
+* rejtett pszichológiai rivalizálás
+- hierarchikus csoportosulás
+- fizikai konfliktusok
+MC Mi jellemzi az időskori tanulási stílust?
+* non-formális
+* lassabb ritmus, saját tempó
+* kizárólag azt fogadja be, ami egyezik a rögzült értékrendjével
+- versenyorientált
+- frontális, tekintélyelvű
+MC Melyek a felnőttkori tanulás blokkoló tényezői?
+* változástól való erős idegenkedés
+* korábbi negatív attitűdök
+* munka miatti fáradtság
+- egocentrikus gondolkodás
+- vak bizalom az oktatóban
+FILL Óvodáskorban a gyermek [erős nagyizmokkal|erős finommotorikával] rendelkezik, finommotorikájában a [lányok|fiúk] kissé fejlettebbek.
+FILL Kisiskoláskor [szenzibilis|kritikus] időszak: villámgyors motoros tanulás, de a csontok és inak [túlterhelése tilos|terhelése kötelező].
+FILL Korai serdülőkorban a [kortárscsoport|pedagógus|család] veszi át az irányítást; a fiúkra [hierarchikus csoportosulás|klikkesedés|rejtett rivalizálás] jellemző.
+FILL Késői serdülőkorban alkalmazandó a [partneri kommunikáció|merev tekintélyelvűség|büntetés] és tisztelet; fontos elmagyarázni, hogy a koordináció romlása [természetes fizikai folyamat|a tehetség hiánya|lustaság].
+FILL Ifjúkorban a pedagógus fegyvere nem a [fegyelmezés|megértés], hanem a mély megértés és a [partneri beszélgetés|szigorú szabályozás|versenyeztetés].
+FILL A felnőttkori tanulás szigorúan [belső|külső] motivációjú, öntevékeny, és az [élettapasztalaton|tekintélyen|osztályzaton] átszűrt.
+FILL A pedagógus szerepköre a [diktáló tekintélytől|facilitáló partnertől] a [facilitáló partnerig|diktáló tekintélyig] tolódik el.
+FILL Az „Irányító / Szabályalkotó” szerepben a tanár birtokolja az [abszolút tudást|tanácsadói szerepet], a „Tanácsadó / Facilitátor” szerepben a kapcsolat [egyenrangú, demokratikus|hierarchikus|tekintélyelvű].
+FILL A diagnosztikai térkép szerint ifjúkorban a domináns motiváció az [önállóság|játék|dicséret], a kritikus veszély a [krízis / drog|baleset|bizonytalanság].
+FILL Időskorban a domináns motiváció az [életminőség / egészség|kortárscsoport|dicséret], a kritikus veszély a [bizonytalanság|lázadás|baleset].

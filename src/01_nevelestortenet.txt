@@ -1,0 +1,277 @@
+@topic Neveléstörténet – a sportpedagógia evolúciója
+TF- Az előember idejében már létezett szervezett oktatás.
+TF+ Az őskori nevelésben a hagyományőrzés és az asszimilációs funkció dominált.
+TF+ Az ősközösségekben a gyermekek nevelésének módszere játékos keretek között, utánzással, munkamegosztás nélkül zajlott.
+TF+ Ausztráliában a „természetes büntetés” volt jellemző, fegyelmezés nem volt.
+TF+ Az indiánoknál büntetésként a gyermeket rövid időre kizárták a törzsből.
+TF+ Az intézményes nevelés csírái közé tartozott a beavatás (iniciáció).
+TF+ Az ókori keleten a legnagyobb tudás a papok kezében volt.
+TF- Az ókori keleti kultúrákban az államhatalom a népgyűlés kezében volt.
+TF+ Mezopotámiában a sumérok nevéhez fűződik az írnokképző „templomiskola” megteremtése.
+TF+ Az ókori Egyiptomban a gyermekgyilkosság tiltott volt.
+TF- Egyiptomban az írnokképzésben az osztályokat szigorúan életkor szerint szervezték.
+TF+ Az ókori Rómában a gyermekek 17 éves koruktól szavazhattak.
+TF+ Rómában 7 éves korig az anya volt a nevelő, utána az apa tanította a gyermeket.
+TF+ Spártában a gyermekek 7 éves korukig családban nevelkedtek.
+TF+ Spártában a lányok is edzettek, az erős utódok érdekében.
+TF- Quintilianus támogatta a megalázó testi fenyítést a vir bonus nevelésében.
+TF+ A középkorban a gyermeket eredendő bűnnel terhelt, fegyelmezendő lénynek tekintették.
+TF+ A reneszánsz gyermekképe szerint a gyermek nem miniatűr felnőtt, hanem fejleszthető, egyedi személyiség.
+TF+ Erasmus és Montaigne élesen bírálta a mechanikus magolást és a félelemre épülő tanítást.
+TF- A 17. századig a pedagógia fő célja a gyermek természetes fejlődési ütemének követése volt.
+TF+ Rousseau szerint a gyermek nem kis felnőtt, és eredendően jó.
+TF+ A jezsuiták tudatosan használták a strukturált versenyt, a jutalmazást és a csoportszervezést a motiválásra.
+TF- A nevelés történetében a gyermekkép változása egyenes, töretlen fejlődési vonalat mutat.
+TF+ Herbart vezette be a „nevelő oktatás” fogalmát.
+TF+ A „Muscular Christianity” szerint a testi erő a keresztény férfiasságot, az erkölcsi szolgálatot és a fair play-t támogatja.
+TF- A 19. századi hagyományos pedagógiában a belső motiváció (a mozgás és felfedezés öröme) dominált.
+TF+ A reformpedagógiában a pedagógus nem parancsnok, hanem környezetteremtő facilitátor.
+TF+ A mai sportpedagógia nem egy légből kapott elmélet, hanem 3000 év felismeréseinek szintézise.
+SC Melyik folyó NEM tartozik az ókori keleti (folyammenti) kultúrákhoz?
+* Amazonas
+- Nílus
+- Tigris
+- Gangesz
+SC Melyik kultúrában volt kiemelkedő az írnokképzés („tábla háza”, „bölcsesség háza”)?
+* Mezopotámia
+- Spárta
+- Ausztrália
+- Kína
+SC Melyik kultúrában volt jellemző a „természetes büntetés”?
+* Ausztrália
+- Egyiptom
+- Róma
+- Spárta
+SC Az ókori Rómában melyik iskolatípusban tanították a költészetet és irodalmat (11–12 éves fiúknak)?
+* Grammatika iskola
+- Ludus
+- Retorika iskola
+- Gümnaszion
+SC Hogy hívták azt a római iskolát, ahol írni, olvasni és számolni tanultak?
+* Ludus
+- Agógé
+- Palaisztra
+- Bölcsesség háza
+SC Mi volt a retorika iskola fő célja Rómában?
+* A szónoki képesség és a politikai pályára való felkészítés
+- Az írás és olvasás alapjai
+- A katonai kiképzés
+- A költészet és irodalom tanítása
+SC Milyen eszmény jellemezte Spártát az ókori nevelés mátrixában?
+* Az Állam katonája
+- A Harmonikus polgár
+- A Praktikus polgár
+- A Vir bonus
+SC Milyen eszmény jellemezte Athént az ókori nevelés mátrixában?
+* A Harmonikus polgár
+- Az Állam katonája
+- A Praktikus polgár
+- A Gentleman
+SC Mi volt a római nevelés fókusza?
+* Mos maiorum (ősi erkölcsök), kötelességtudat, katonai használhatóság
+- Kalokagathia és areté
+- Az állam feltétlen szolgálata, agógé
+- A hét szabad művészet
+SC Hány éves kortól kezdődött a spártai agógé rendszer?
+* 7 éves kortól
+- 3 éves kortól
+- 12 éves kortól
+- 17 éves kortól
+SC Ki mondta: „A túlzott testi képzés durvasághoz, a puszta zenei képzés elpuhuláshoz vezet”?
+* Platón
+- Arisztotelész
+- Quintilianus
+- Szókratész
+SC Mit jelent az areté?
+* Erkölcsi kiválóság
+- Ősi erkölcsök
+- Becsületes ember
+- Testi szépség
+SC Mit jelent a „vir bonus”?
+* Becsületes ember
+- Ősi erkölcsök
+- Harmonikus polgár
+- Erkölcsi kiválóság
+SC Ki alapította a Casa Giocosát Mantovában?
+* Vittorino da Feltre
+- Erasmus
+- Comenius
+- Loyolai Ignác
+SC Mi volt a jezsuita kollégiumok egységes oktatási rendje?
+* Ratio Studiorum
+- Orbis Sensualium Pictus
+- Mos maiorum
+- Trivium
+SC Ki alapította a jezsuita rendet, amelynek kollégiumai a versengés pedagógiáját alkalmazták?
+* Loyolai Ignác
+- Luther Márton
+- Kálvin János
+- Aquinói Tamás
+SC Kinek a műve az Orbis Sensualium Pictus, az első képes tankönyv?
+* Comenius
+- John Locke
+- Rousseau
+- Pestalozzi
+SC Ki írta le az elmét „tabula rasaként” (tiszta lap), és ki tűzte ki célul a ’gentleman’ nevelését?
+* John Locke
+- Comenius
+- Herbart
+- Rousseau
+SC Kinek a nevéhez fűződik a „negatív nevelés” (a környezet láthatatlan rendezése direkt tiltás helyett)?
+* Rousseau (Emil)
+- Pestalozzi
+- Locke
+- Montessori
+SC Kinek a nevéhez fűződik a ’fej, szív és kéz’ (értelem, erkölcs, cselekvés) harmonikus egysége?
+* Pestalozzi
+- Rousseau
+- GutsMuths
+- Dewey
+SC Ki rendszerezte a futást, ugrást, mászást és úszást „Gimnasztika az ifjúság számára” című művében?
+* GutsMuths
+- Jahn
+- Ling
+- Thomas Arnold
+SC Melyik nemzeti gimnasztika kapcsolódik Linghez?
+* Svéd
+- Német
+- Angol
+- Francia
+SC Ki volt az angol public school csapatsport-forradalmának kulcsfigurája?
+* Thomas Arnold
+- Friedrich Jahn
+- Herbart
+- Pierre de Coubertin
+SC Kinek a programjához kötődik „A gyermek százada” elnevezés?
+* Ellen Key
+- Maria Montessori
+- John Dewey
+- Célestin Freinet
+SC Mi a pragmatizmus (Dewey) kulcsgondolata?
+* Learning by doing – a tanulás valós problémamegoldás és társas cselekvés
+- Előkészített környezet, önálló eszközhasználat
+- Euritmia és ritmikus művészeti mozgás
+- Tabula rasa
+SC Melyik reformpedagógiai irányzathoz kötődik az euritmia?
+* Steiner (Waldorf)
+- Freinet
+- Montessori
+- Dewey
+SC Mit jelent a 17. századi pedagógiai fordulópont?
+* „A módszer követi a gyermeket” – a gyermek természetes fejlődési üteméhez igazítják a tanítást
+- „A tekintély formálja a gyermeket”
+- A testnevelés teljes kiszorulása az iskolából
+- A lovagi nevelés megjelenése
+MC Melyek tartoztak az ókori keleti folyammenti kultúrák folyói közé?
+* Nílus
+* Tigris
+* Eufrátesz
+* Sárga folyó
+- Amazonas
+- Duna
+MC Melyek jellemzik a beavatást (iniciációt)?
+* fizikai erőpróbák
+* a törzs története, mondavilága, rituálék
+* a fiatalok elkülönítése felkészítő táborban
+- írnokképző templomiskola
+- grammatika iskola
+MC Mely erkölcsi értékek elsajátítása volt fontos az ősközösségi nevelésben?
+* bátorság
+* segítőkészség a törzs tagjai iránt
+* az ellenség engesztelhetetlen gyűlölete
+- az idősek kötelező elhagyása
+- az írásbeliség tisztelete
+MC Mely módszerek jellemezték a spártai nevelést?
+* tűrés, fájdalom
+* kevés komfort
+* harci felkészülés és folyamatos versengés
+- zene és költészet egyensúlya
+- a testi fenyítés tilalma
+MC Mely gondolkodók kapcsolódnak az athéni kalokagathia eszményéhez a diasor szerint?
+* Szókratész
+* Platón
+* Arisztotelész
+- Quintilianus
+- Aquinói Tamás
+MC Mely jellemzők illenek a középkori lovagság útjára?
+* apródból fegyverhordozó, majd lovag
+* lovaglás, vívás, vadászat mint próbatételek
+* lovagi becsületkódex (hűség, gyengébbek védelme)
+- a hét szabad művészet memorizálása
+- tabula rasa
+MC Mely tárgyak/módszerek kapcsolódnak a középkori egyház útjához?
+* a hét szabad művészet (trivium, quadrivium)
+* szigorú memorizálás
+* a test háttérbe szorítása a lelki üdvösség javára
+- futás, úszás és labdajáték
+- Ratio Studiorum
+MC Mi jellemezte a Casa Giocosát?
+* a szellemi tanulmányokat futás, úszás és labdajáték egészítette ki
+* a testmozgás az egészség szolgálatában állt
+* Mantovában működött
+- a jezsuiták alapították
+- a testi fenyítésre épült
+MC Mely elemek alapozzák meg a protestáns etikán (Luther, Kálvin) alapuló nevelést?
+* szorgalom
+* rendszeresség
+* önellenőrzés
+* fegyelmezett kötelességtudat
+- euritmia
+- negatív nevelés
+MC Mely állítások igazak Comeniusra?
+* a fokozatosság elve: ismerttől az ismeretlen felé
+* érzékszervi tapasztalás
+* az iskola legyen félelemmentes, örömteli műhely
+- tabula rasa
+- negatív nevelés
+MC Mely állítások igazak John Locke-ra?
+* a fizikai edzettség az alap
+* fokozatos szoktatás a hideghez, fáradtsághoz
+* az önuralom kiépítése a puszta parancsolgatás helyett
+- az első képes tankönyv megírása
+- Ratio Studiorum
+MC Mely jellemzők írják le a 19. századi nemzeti gimnasztikákat (Jahn, Ling)?
+* anatómiai, egészségügyi szempontok
+* katonai/nemzetnevelési célok
+* szigorúan szabályozott tornarendszerek
+- learning by doing
+- szabad szövegalkotás
+MC Mely jellemzők tartoznak a reform (20. sz.) oldalra a diagnosztikai mátrixban?
+* a pedagógus facilitál, környezetet teremt
+* tapasztalati és problémamegoldó tanulás
+* belső motiváció
+* együttműködés, önszabályozás, jellemformálás
+- mechanikus ismétlés
+- külső motiváció (büntetés, jutalom, osztályzat)
+MC Mely jellemzők tartoznak a hagyományos (19. sz.) oldalra a diagnosztikai mátrixban?
+* a pedagógus irányít és utasít
+* mechanikus ismétlés, formalizált gyakorlatok
+* fegyelem, engedelmesség, fizikai teljesítmény
+- learning by doing
+- a mozgás és a felfedezés öröme
+MC Mely kérdések kísérik végig a korszakokat a nevelés történetében?
+* Milyen képet alkottak a gyermekről?
+* Milyen emberré akarták nevelni?
+* Ki irányította a nevelést, és milyen módszerekkel?
+* Milyen szerepet kapott a test, a játék és a versengés?
+- Mennyibe került az oktatás?
+MC Mely reformpedagógusok tartoznak „A Cselekvő Gyermek” ábrájához?
+* Dewey
+* Montessori
+* Freinet
+* Steiner
+- Herbart
+- Jahn
+FILL A spártai nevelés fókusza az állam feltétlen szolgálata volt, az [agógé|ludus|gümnaszion] rendszer [7|3|12] éves kortól kezdődött.
+FILL Athénban a [kalokagathia|mos maiorum|areté] a testi szépség és erkölcsi jóság egységét jelentette, a sport célja az erkölcsi kiválóság, azaz az [areté|agógé|vir bonus] és a mértékletesség volt.
+FILL Rómában a fókusz a [mos maiorum|kalokagathia|tabula rasa] (ősi erkölcsök) volt, bár [Quintilianus|Platón|Cicero] már elutasította a megalázó testi fenyítést.
+FILL A középkorban két út létezett: az Egyház útja a [lélek/elme|test/becsület], a Lovagság útja a [test/becsület|lélek/elme] fejlesztését helyezte előtérbe.
+FILL A 17. századig a [tekintély|módszer|játék] formálta a gyermeket; Comenius és Locke fellépésével „a [módszer|tekintély|természet] követi a gyermeket”.
+FILL Comenius az [Egyetemes|Empirikus|Pragmatikus] jelzőt kapta, John Locke pedig az [Empirikus|Egyetemes|Romantikus] jelzőt.
+FILL Rousseau [Emil|Orbis Pictus|Ratio Studiorum] című művében a [negatív|pozitív|katonai] nevelést hirdette.
+FILL Jahn a [német|svéd|angol] gimnasztika, Ling a [svéd|német|francia] gimnasztika képviselője.
+FILL Montessori módszerének lényege az [előkészített környezet|learning by doing|euritmia], ahol a [finommotoros|nagymozgásos|versenyszerű] mozgás az értelmi fejlődés része.
+FILL A gyermekkép változása: Közösségi szerep → [Polgár és harcos|Vallásos rend|Aktív, autonóm tanuló] → Vallásos rend → [Fejleszthető egyén|Polgár és harcos|Közösségi szerep] → Iskolázott állampolgár → Aktív, autonóm tanuló.
+FILL A sportpedagógia „DNS-ében” a 19. századot [Arnold|Rousseau|Comenius] képviseli a csapatszellemmel, a felvilágosodást [Rousseau|Arnold|Dewey] a természetes, szabad mozgással.
+FILL „A sport nevelő hatása csak akkor érvényesül, ha a fizikai teljesítmény [erkölcsi, közösségi|anyagi|politikai] célokkal és a gyermek [méltóságának|teljesítményének|szüleinek] tiszteletével társul.”
+FILL Mezopotámiában az írnokok hierarchiája: kisírnok – írnok – [főírnok|főpap|fáraó] – királyi [főjegyző|kincstárnok|hadvezér].

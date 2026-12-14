@@ -1,0 +1,165 @@
+@topic Sportszülőség és konfliktusok
+TF+ A szülői bevonódás egy típusa, amikor ritkábban jelennek meg a szülők a versenyeken, anyagilag kevésbé támogatják a sportot és kevesebbszer vesznek részt az egyesület önkéntes programjaiban.
+TF- A szülők túlzott bevonódása a gyermek sportolásába nem jár veszélyekkel, sőt előnyös a szocializáció és egészségnevelés szempontjából.
+TF+ Kutatási eredmények alapján feladatorientált környezetben a támogató edzői magatartás motiválja a sportolót, így eredményes lesz a versenyeken.
+TF+ A közepes szintű szülői részvétel a leghatékonyabb a fiatal számára.
+TF+ Kovács Krisztina sportszülő-felmérésében 991 csapatsportoló gyermek szülője vett részt.
+TF- A sportszülői szerepben idővel csökkenő terhek és növekvő részvétel jellemző.
+TF+ A szülőnek dicsérnie kell a gyermeket azért, amiért versenyzett, és nem az elért eredményért.
+TF- A szülőnek ajánlott a pálya széléről utasításokat adnia gyermekének.
+TF+ A csapatverseny stratégiája és a gyermek taktikája tabu téma a szülő és az edző között.
+TF+ A lelátóról „edzősködő” sportszülő aláássa az edző tekintélyét és zavarba hozza a játékosokat.
+TF+ Az egészséges versenyzésben az ellenfél partner, a dekompetícióban ellenség.
+TF- A dekompetícióban a játékvezető fontos, megbecsült szereplő.
+TF+ A reverse socialization azt jelenti, hogy a gyermek is hat a szülőre.
+TF+ Harwood és Knight (2015) modellje hat sportszülői kompetenciaterületet ír le.
+TF- Côté modellje szerint az Investment szakaszban (15+ év) a szülőnek egyre jobban irányítania kell a gyermeket.
+TF+ Serdülőkorban a szülő egyre kevésbé irányít, inkább háttértámogatóvá válik.
+SC Mi a szülői bevonódás azon típusa, amikor a szülő rejtett vagy nem tudatos célja, hogy gyermeke a sport által kiemelkedő sikert érjen el?
+* Túlzott bevonódás
+- A bevonódás hiánya
+- Közepes szintű részvétel
+- Autonómiatámogató bevonódás
+SC Mi a szülői bevonódás azon típusa, amikor a szülő támogató, reális elvárásai vannak és nyitott a kommunikáció?
+* Közepes szintű részvétel
+- Túlzott bevonódás
+- A bevonódás hiánya
+- Politikus sportszülő
+SC Melyik sportszülő-típus célja a gyermek jobb pozíciója?
+* Politikus sportszülő
+- Hibáztató sportszülő
+- Kifogáskereső sportszülő
+- Ordítozó sportszülő
+SC Melyik sportszülő-típus tereli a figyelmet a gyermeke hibáiról más játékosokra, ezzel megosztva a csapatot?
+* Hibáztató sportszülő
+- Politikus sportszülő
+- Lelátóról edzősködő sportszülő
+- Kifogáskereső sportszülő
+SC Dorsch és mtsai (2021) szerint melyik korszak fő kérdése: „Mit tesz a gyermekkel a szülő sportbeli viselkedése?”
+* 1982–1998: Hatás
+- 1968–1981: Szocializáció
+- 1999–2020: Kapcsolat és fejlődés
+- 2020-as évek: Kompetencia és képzés
+SC Melyik korszakra jellemző a Bandura-féle szociális tanuláselmélet és a modellkövetés a sportszülőség kutatásában?
+* 1968–1981: Szocializáció
+- 1982–1998: Hatás
+- 1999–2020: Kapcsolat és fejlődés
+- 2020-as évek
+SC Melyik korszakban jelenik meg a Self-Determination Theory (autonómia, kompetencia, kapcsolódás) a sportszülőség kutatásában?
+* 1999–2020: Kapcsolat és fejlődés
+- 1968–1981: Szocializáció
+- 1982–1998: Hatás
+- 1960 előtt
+SC Mi jellemzi a 2020-as évek sportszülő-kutatását?
+* Sportszülő-képzések, intervenciók, tudatos és tanulható sportszülőség
+- A szülő mint modell, a sport iránti érdeklődés közvetítője
+- Támogatás vagy nyomás kérdése
+- A nemi szerepek vizsgálata
+SC Côté modelljében melyik szakasz jellemző kb. 6–12 éves korban (sokféle sport kipróbálása, játék és élmény)?
+* Sampling
+- Specializing
+- Investment
+- Recreation
+SC Côté modelljében melyik szakasz jellemző kb. 12–15 éves korban (fókuszálás, nagyobb elköteleződés)?
+* Specializing
+- Sampling
+- Investment
+- Mastery
+SC Melyik nevelési stílus a leghatékonyabb Harwood és Knight szerint?
+* Autonómiát támogató, következetes (authoritative)
+- Autoriter
+- Megengedő
+- Elhanyagoló
+SC Melyik kevésbé hatékony nevelési stílusra jellemző a túlzott kontroll és alacsony beleszólás a gyermek részéről?
+* Autoriter
+- Megengedő
+- Elhanyagoló
+- Authoritative
+SC Mi jellemzi az egészséges versenyzés motivációját?
+* Intrinsic – a tevékenység szeretete, megosztott élmények
+- Extrinsic – egyéni érvényesülés az ellenfél kárára
+- Dominancia és uralkodás
+- A győzelem mindenek fölött
+SC Mi a dekompetíció alapvető hasonlata?
+* Háború, csata
+- Partnerség
+- Játék
+- Ünnep
+SC Kovács, Gyömbér, Kelemen, F. Földi (2019) szerint mikor a legerősebb a kapcsolat a támogató edző és a fejlődni akaró gyermek eredményessége között?
+* Kezdőknél, amikor még nincsenek versenyeredmények
+- Élsportolóknál
+- Felnőtt korban
+- Csak egyéni sportágakban
+SC Görög (2018) vizsgálata kiket érintett?
+* 100 felnőtt női labdarúgó játékost (NB1 és NB2)
+- 991 sportszülőt
+- 257 egyetemi hallgatót
+- 126 ötödik osztályost
+MC Melyek a gyermek céljai a sportolásban a diasor szerint?
+* szórakoztató legyen a tevékenység
+* képességeik gyarapodjanak
+* szeretnének kitűnni
+* egy valódi csoporthoz tartozás
+- a szülő megélhetésének biztosítása
+MC Milyen szerepeket tölt be a szülő a sportoló gyermek életében?
+* érzelmi támasz
+* információs támasz
+* anyagi támasz
+* szerepmodell
+- játékvezető
+- csapatkapitány
+MC Mely szinteken jelenik meg a sportszülő bevonódása?
+* érzelmek szintjén
+* tudatosság szintjén
+* viselkedésben
+* kapcsolatok szintjén
+- jogi szinten
+MC Mely stresszorokat vizsgálta Kovács Krisztina sportszülő-felmérése?
+* szülői énkép
+* klubra/egyesületre vonatkozó stresszorok
+* gyermek fejlődésére vonatkozó stresszorok
+* családra ható tényezők
+* mérkőzésekre/versenyekre vonatkozó stresszorok
+- az edző fizetése
+MC Melyek a sportszülői kompetencia (Harwood & Knight, 2015) területei?
+* megfelelő sportolási lehetőség és támogatás
+* megfelelő nevelési stílus
+* a verseny érzelmi terheinek kezelése
+* kapcsolatok kezelése
+- a gyermek edzéstervének megírása
+- a játékvezetők értékelése
+MC Mely tanácsok szerepelnek a sportszülőknek szóló ajánlásokban?
+* Bízza gyermekét az edzőre.
+* Ne ássa alá az edző tekintélyét.
+* Az eredménytől függetlenül mutassa ki szeretetét.
+* Ne szidja a játékvezetőket.
+- Adjon utasításokat a pálya széléről.
+- Próbálja megoldani gyermeke összes problémáját.
+MC Mi jellemzi a dekompetíciót?
+* extrinsic motiváció
+* egydimenziójú célok: dominancia, felsőbbrendűség
+* a szabályok tudatos áthágása a győzelem érdekében
+* negatív érzelmek dominálnak
+- a játékvezető megbecsült szereplő
+- az egyéni legjobb teljesítmény a siker
+MC Melyek a 1982–1998 közötti „Hatás” korszak kulcsfogalmai?
+* támogatás vs. nyomás
+* Achievement Goal Theory (feladat- vs. eredményorientáció)
+* versenyszorongás
+* reverse socialization
+- Self-Determination Theory
+- Bandura szociális tanuláselmélete
+MC A „sporttal járó szervezési és családi terhek” közül melyek FEJLŐDÉSI terhek?
+* klub- vagy edzőváltás
+* magasabb szintre kerülés, kiválasztás
+* tanulás és sport egyensúlya
+- utazás, logisztika, költségek
+- felszerelés, nevezések
+FILL A szülői bevonódás három típusa: a bevonódás [hiánya|túlzása], a [közepes szintű részvétel|teljes bevonódás|passzív részvétel] és a túlzott bevonódás.
+FILL Az egészséges versenyzésben a siker az [egyéni legjobb teljesítmény elérése|mások legyőzése], a dekompetícióban [mások legyőzése|az egyéni legjobb teljesítmény].
+FILL Côté modellje szerint a [Sampling|Specializing|Investment] szakaszban a szülő lehetőségeket teremt, az [Investment|Sampling|Specializing] szakaszban fokozatosan hátralép és az autonómiát támogatja.
+FILL Dorsch és mtsai (2021) szerint 1968-ban a szülő mint [modell|edző|szponzor], a sport iránti érdeklődés közvetítője jelent meg; 1999-től a szülő–sportoló–[edző|bíró|iskola] rendszer került előtérbe.
+FILL A szülői támogatás és a feladatorientáció kapcsolata erősebb, minél [kevesebb|több] a heti edzésszám, és ha még [nincsenek|vannak kiemelt] versenyeredmények.
+FILL A sportszülő-kompetencia modell [Harwood és Knight|Dorsch és mtsai|Côté] (2015) nevéhez fűződik, angolul „sport parenting [expertise|pressure|style]”.
+FILL Az elhanyagoló nevelési stílusra [alacsony bevonódás|túlzott kontroll|kevés határ], a megengedőre [kevés határ, kevés iránymutatás|túlzott kontroll|alacsony bevonódás] jellemző.
+FILL „A sport a gyermeke [kalandja|munkája|kötelessége], nem az Öné.” Nagyon valószínűtlen, hogy gyermeke [Olimpiai Bajnok|profi edző|játékvezető] lesz.

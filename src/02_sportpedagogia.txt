@@ -1,0 +1,157 @@
+@topic Sporttudomány és sportpedagógia
+TF+ A sportpedagógia a neveléstudomány és a sporttudomány metszetében helyezkedik el.
+TF+ A sportpedagógia tárgya a sportoló tevékenységének vizsgálata pedagógiai nézőpontból, a teljesítménynövelés aspektusából.
+TF- A sportpedagógia célja kizárólag a fizikai teljesítmény mérése.
+TF+ A sport funkciói közé sorolható az egészségfejlesztő és a közösségépítő funkció is.
+TF+ A sporttevékenység minden fokon közösségi szemléletet feltételez, de nem biztos, hogy ez spontán módon ki is fejlődik.
+TF+ A közös gyakorlatozások, a játékos együttes munka és a közös eredményre törekvés kollektív magatartás kialakítását igényli.
+TF- Az edző közvetlen és elsődleges feladata a hazafias nevelés.
+TF+ Az edző teremti meg a hazafias nevelés mikrokörnyezetét, tudatosító munkával és személyes példamutatással.
+TF+ A sportban az azonnali visszajelzés azt jelenti, hogy a legkisebb részteljesítmény is azonnal minősíti a magatartás eredményességét.
+TF- Az általános sportban a szubjektív személyiségtényezők maximális és teljes körű igénybevétele jellemző.
+TF+ Az élsport célkitűzése az adott sportág csúcsteljesítményének túlszárnyalása.
+TF+ A sikeréhség a holtponton motiválja a sportolót, de pedagógiai mederbe terelés nélkül túlzott agresszióhoz is vezethet.
+TF+ A csapaton belüli széthúzás és a személyközi feszültségek egyenes utat jelentenek a teljesítmény csökkenéséhez.
+TF- A sportolás pótolja a pedagógiai folyamatot, ezért külön nevelési munkára nincs szükség.
+TF+ A természetes mozgásszükséglet kielégítése a modern embernél egyre nagyobb akadályokba ütközik.
+SC Mi a sportpedagógia célja?
+* A sporttevékenységben felmerülő pedagógiai problémák célzott megoldása
+- A sportoló tevékenységének vizsgálata élettani nézőpontból
+- A sportág szabályainak kidolgozása
+- Az edzők jogi képzése
+SC Mi a sportpedagógia feladata?
+* A sportoló felkészítésében érvényesülő pedagógiai törvényszerűségek feltárása, sajátos követelmények és eljárások meghatározása
+- A sportolók orvosi ellátása
+- A versenynaptár összeállítása
+- A sportlétesítmények fejlesztése
+SC Melyik NEM a sport négy nevelési alappillére (funkciója) közül való?
+* Gazdasági funkció
+- Erkölcsi funkció
+- Magatartásformáló funkció
+- Munkáltató funkció
+SC Kitől származik az idézet: „A sport az emberi lélekbe az intellektus és erkölcs számos csíráját plántálja.”?
+* Coubertin (1936)
+- Heller Ágnes (1970)
+- Platón
+- Thomas Arnold
+SC Kitől származik: „A mindennapi életben az egész ember vesz részt, illetve a mindennapi élet cselekvésformái azok, amelyekben az egész ember kialakul.”?
+* Heller Ágnes (1970)
+- Coubertin (1936)
+- Herbart
+- Pestalozzi
+SC A neveléstudománnyal való kapcsolat melyik eleme: „a társadalmi alkalmazkodóképesség fejlődésének elősegítése”?
+* Szocializáció
+- Értékteremtés
+- Egészség és kultúra
+- Versenyképesség
+SC A neveléstudománnyal való kapcsolat melyik eleme: „anyagi és szellemi értékek termelése, melyek a műveltség átadása során egyéni aktivitássá alakulnak”?
+* Értékteremtés
+- Szocializáció
+- Versenyképesség
+- Egészség és kultúra
+SC Melyik edzői eszköz tartozik a MEGELŐZÉS (proaktív lépések) közé?
+* Modellezés – a versenyek várható nehéz helyzeteinek előzetes elemzése
+- Értékelés – versenyek közös elemzése
+- Viselkedéskultúra – helyes viselkedés megkövetelése kudarc esetén
+- Transzfer – a sikerigény átvitele a tanulásra
+SC Egy fájó vereség után nem hibáztatás, hanem objektív videós elemzés történik. Melyik edzői eszközről van szó?
+* Kezelés (reaktív) – értékelés, ok-feltárás
+- Megelőzés (proaktív) – modellezés
+- Megelőzés (proaktív) – célkitűzés
+- Önismeret fejlesztése
+SC Egy tornász leesik a szerről, de azonnal visszaáll befejezni a gyakorlatot. Mit illusztrál ez a példa?
+* Az azonnali visszajelzést és a „hidegvért” (Coubertin)
+- A dekompetíciót
+- A hazafias nevelést
+- A transzfert
+SC Mi a sporttevékenység struktúrájának három eleme?
+* Cél – Folyamat – Eredmény
+- Edzés – Verseny – Pihenés
+- Életvitel – Személyiség – Társadalom
+- Erkölcs – Magatartás – Munka
+SC Melyik NEM tartozik a sporttevékenység háttérdimenziói közé?
+* Versenynaptár
+- Életvitel
+- Személyiségstruktúra
+- Társadalmi valóság
+SC Melyik nem nevelési színtér a felsoroltak közül (a moodle-kérdés szerint)?
+* Katonaság
+- Család
+- Iskola
+- Sportegyesület
+MC Melyek a sport négy nevelési alappillére (funkciója)?
+* Erkölcsi funkció
+* Magatartásformáló funkció
+* Munkáltató funkció
+* Szocializációs funkció
+- Gazdasági funkció
+- Szórakoztató funkció
+MC Mely elemek alkotják a sportpedagógia kapcsolatát a neveléstudománnyal?
+* Értékteremtés
+* Szocializáció
+* Egészség és kultúra
+* Versenyképesség
+- Doppingellenesség
+MC Mely tulajdonságok szerepelnek az élsportoló személyiségprofiljában?
+* tetterő és harckészség
+* sikeréhség és élménykeresés
+* akaraterő és fegyelmezettség
+* bátorság és önbizalom
+- közöny és passzivitás
+- alacsony igényszint
+MC A személyiség „kétélű kardja”: melyek a POZITÍVUMOK?
+* kiváló alkalmazkodóképesség
+* kontaktusérzékenység
+* magas affektivitás
+- agresszivitás és harci/opponáló kedv
+- önfejűség és ellenállási törekvés
+MC A személyiség „kétélű kardja”: melyek a KOCKÁZATOK?
+* túlzott önértékelés és érvényesülni akarás
+* agresszivitás és harci/opponáló kedv
+* önfejűség és ellenállási törekvés
+- kontaktusérzékenység
+- kiváló alkalmazkodóképesség
+MC Melyek a konfliktusok és stressz forrásai a sportban a diasor szerint?
+* a sportolói „szerepkör” és a sportpolitika nyomása
+* az igényszint és a valós teljesítmény ellentmondásai
+* a siker és kudarc szubjektív vs. objektív megítélése
+* csapaton belüli széthúzás
+- a túl sok pihenőidő
+MC Melyek tartoznak az edzői eszköztár MEGELŐZÉS (proaktív) részéhez?
+* önismeret
+* célkitűzés
+* modellezés
+- értékelés
+- transzfer és rendezés
+MC Melyek tartoznak az edzői eszköztár KEZELÉS (reaktív) részéhez?
+* értékelés
+* viselkedéskultúra
+* transzfer és rendezés
+- modellezés
+- önismeret
+MC A szocializáció és közösségépítés szintjei közül mi jellemzi a CSAPATOT?
+* szabályokhoz kötöttség
+* összetartozás, egymásrautaltság
+* közös célkitűzések
+- a teljesítmény határozza meg a közösségben elfoglalt helyzetet
+- a hagyományok hosszú távú kiépítése
+MC Mi jellemzi a sportolót a hazafiság és nemzeti identitás szempontjából?
+* történelmi gyökerek átélése: önfeláldozás, hősi tettek
+* kötelességtudat és egymásért küzdeni tudás
+* helytállás a nehéz küzdelmekben
+- a hazára vonatkozó ismeretrendszer átadása a csapatnak
+MC Mely akadályok nehezítik a modern ember természetes mozgásszükségletének kielégítését?
+* szolgáltatások bővülése
+* városiasodás
+* ülő életmód
+- a sportlétesítmények számának növekedése
+- a szabadidő növekedése
+FILL Általános sportban a célkitűzés a játék, [rekreáció|csúcsteljesítmény|rekordhajhászás] és egészségmegőrzés; az élsportban az adott sportág [csúcsteljesítményének|szabályainak|népszerűségének] túlszárnyalása.
+FILL Az általános sportban [mérsékelt|maximális|teljes körű] pszichikai és fizikai terhelés jellemző, az élsportban a szubjektív személyiségtényezők [maximális|mérsékelt|minimális] igénybevétele.
+FILL Az élsportban a fejlesztés jellege maximális hatásfokú, tudatos, [tervszerű|spontán|szabad célú] pedagógiai folyamat, míg az általános sportban a [spontánabb, szabad célú|tervszerű, tudatos] elemek dominálnak.
+FILL A sporttevékenység struktúrájában a Cél tudatosan meghatározott cél és [szabad célú játékos|kötelező|versenyszerű] elemek; az Eredmény a teljesítmény elvárása és [versenyszerű motívumok|játékos elemek|mozgásos cselekvés].
+FILL A sportpedagógus nem csupán a [fizikai teljesítményt|személyiséget|szabályokat] méri, hanem a [személyiség|csapat|sportág] struktúráját építi.
+FILL A sportolás nem [pótolja|helyettesíti a sportolót] a pedagógiai folyamatot – a sportolás maga válik [pedagógiai folyamattá|versennyé|szórakozássá].
+FILL Az edző megelőző eszköze a [célkitűzés|értékelés|transzfer]: reális követelmények és a várható eredmények [objektív|szubjektív|optimista] előrejelzése.
+FILL A [transzfer|modellezés|célkitűzés] a sikerigény átvitele az élet egyéb területeire, például a [tanulásra|versenyre|edzésre].
+FILL Az edzőtábori közös főzés vagy egy avatási rituálé a csapat [kohézióját|teljesítményét|költségvetését] alapozza meg; a sport alkalmas a [hagyományok|rekordok|szabályok] hosszú távú kiépítésére.

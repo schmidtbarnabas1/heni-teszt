@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sportpedagógia – gyakorló kvíz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button class="brand" id="homeBtn" type="button">Sportpedagógia <span>gyakorló kvíz</span></button>
+  <div class="top-stats" id="topStats"></div>
+</header>
+
+<main id="app">
+  <!-- Setup screen -->
+  <section id="setup" class="screen">
+    <h1>Mit szeretnél gyakorolni?</h1>
+    <p class="lead" id="totalLine"></p>
+
+    <div class="panel">
+      <div class="panel-head">
+        <h2>Témakörök</h2>
+        <div class="mini-actions">
+          <button type="button" data-all="topics">Mind</button>
+          <button type="button" data-none="topics">Egyik sem</button>
+        </div>
+      </div>
+      <div id="topicList" class="check-list"></div>
+    </div>
+
+    <div class="panel">
+      <h2>Kérdéstípusok</h2>
+      <div id="typeList" class="check-list chips"></div>
+    </div>
+
+    <div class="panel row-panel">
+      <div>
+        <h2>Kérdések száma</h2>
+        <div class="seg" id="countSeg">
+          <button type="button" data-v="10">10</button>
+          <button type="button" data-v="25" class="on">25</button>
+          <button type="button" data-v="50">50</button>
+          <button type="button" data-v="100">100</button>
+          <button type="button" data-v="all">Mind</button>
+        </div>
+      </div>
+      <div>
+        <h2>Mód</h2>
+        <div class="seg" id="modeSeg">
+          <button type="button" data-v="practice" class="on">Gyakorlás</button>
+          <button type="button" data-v="exam">Vizsga</button>
+        </div>
+        <p class="hint" id="modeHint"></p>
+      </div>
+    </div>
+
+    <div class="panel row-panel">
+      <label class="check"><input type="checkbox" id="onlyWrong"> Csak a korábban elrontott kérdések</label>
+      <label class="check"><input type="checkbox" id="onlyNew"> Csak a még nem látott kérdések</label>
+    </div>
+
+    <div class="start-row">
+      <span id="poolInfo" class="pool-info"></span>
+      <button type="button" id="startBtn" class="primary big">Indítás</button>
+    </div>
+
+    <details class="panel progress-panel">
+      <summary>Haladásom témakörönként</summary>
+      <div id="progressTable"></div>
+      <button type="button" id="resetBtn" class="danger-link">Haladás törlése</button>
+    </details>
+  </section>
+
+  <!-- Quiz screen -->
+  <section id="quiz" class="screen" hidden>
+    <div class="quiz-head">
+      <div class="bar"><div id="barFill"></div></div>
+      <div class="quiz-meta">
+        <span id="qCounter"></span>
+        <span id="qScore"></span>
+        <button type="button" id="quitBtn" class="link">Befejezés</button>
+      </div>
+    </div>
+
+    <article class="card" id="card">
+      <div class="tags"><span class="tag" id="qType"></span><span class="tag muted" id="qTopic"></span></div>
+      <div id="qBody"></div>
+      <div id="feedback" class="feedback" hidden></div>
+      <div class="card-actions">
+        <button type="button" id="prevBtn" class="ghost" hidden>Előző</button>
+        <button type="button" id="skipBtn" class="ghost">Kihagyom</button>
+        <button type="button" id="checkBtn" class="primary">Ellenőrzés</button>
+        <button type="button" id="nextBtn" class="primary" hidden>Következő</button>
+      </div>
+      <p class="kbd-hint">Billentyűk: <kbd>1</kbd>–<kbd>9</kbd> válasz kiválasztása, <kbd>Enter</kbd> ellenőrzés / tovább</p>
+    </article>
+  </section>
+
+  <!-- Result screen -->
+  <section id="result" class="screen" hidden>
+    <h1>Eredmény</h1>
+    <div class="score-big" id="scoreBig"></div>
+    <div id="scoreByType" class="score-types"></div>
+    <div class="start-row">
+      <button type="button" id="retryWrongBtn" class="primary">Hibásak újra</button>
+      <button type="button" id="againBtn" class="ghost">Új kvíz</button>
+    </div>
+    <h2 id="reviewTitle">Áttekintés</h2>
+    <div id="review"></div>
+  </section>
+</main>
+
+<footer class="foot">Kérdések a kurzus anyagaiból · <span id="footCount"></span></footer>
+
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+@topic Rekreációs sport jóllét és cyberchondria kutatások
+TF+ A rekreációs tevékenységek nemcsak fizikai, hanem mentális és szociális szinten is hatnak az egyének jóllétére.
+TF+ A Rekreációs Sport Jóllét Skála (RSWBS) Pi és mtsai (2022) nevéhez fűződik.
+TF+ A rekreációs jóllét kutatásban a sportolás gyakorisága növelte a pozitív érzelmeket.
+TF- A rekreációs jóllét kutatás szerint a társaságban végzett sport mentálisan hatékonyabb, mint az egyedül végzett.
+TF+ A rekreációs jóllét kutatásban az idősebb válaszadók enyhén kedvezőbb jólléti mutatókkal rendelkeztek.
+TF+ A családi támogatás a családi működéssel mutatta a legerősebb összefüggést (r = 0,560).
+TF- A rekreációs jóllét kutatás véletlenszerű, reprezentatív mintavétellel készült.
+TF+ A cyberchondria vizsgálat H1 hipotézise szerint az online egészségügyi információkeresés gyakorisága pozitív kapcsolatban áll a cyberchondria mértékével.
+TF+ A cyberchondria vizsgálat H3 hipotézise szerint a cyberchondria mértéke nem mutat szignifikáns különbséget nem szerint.
+SC Hány hallgató vett részt a rekreációs sport jóllét kutatásban?
+* 257
+- 504
+- 2090
+- 991
+SC Mennyi volt az RSWBS magyar változatának Cronbach-α értéke?
+* 0,915
+- 0,906
+- 0,777
+- 0,560
+SC Milyen mintavételt alkalmaztak a rekreációs jóllét kutatásban?
+* Egyszeri, nem véletlenszerű kényelmi mintavétel
+- Rétegzett véletlen mintavétel
+- Hólabda-mintavétel
+- Teljes körű adatfelvétel
+SC Milyen eljárással fordították le az RSWBS-t?
+* Kétszeres vakfordítás, anyanyelvi fordítóval
+- Gépi fordítás
+- Egyetlen fordító
+- Nem fordították le
+SC Mi volt a rekreációs jóllét kutatás nemi összetétele?
+* 66% férfi, 34% nő
+- 18% férfi, 82% nő
+- 50% férfi, 50% nő
+- 34% férfi, 66% nő
+SC Hány fős mintán vizsgálták a cyberchondriát egyetemisták körében?
+* 504
+- 257
+- 1278
+- 812
+SC Melyik mérőeszközzel mérték a cyberchondriát?
+* Cyberchondria Súlyossági Skála rövid változata (CSS-12, McElroy et al., 2019)
+- WHO-5 jóllét index
+- RSWBS
+- EAF
+SC Melyik mérőeszközzel mérték a szubjektív jóllétet a cyberchondria vizsgálatban?
+* WHO-5
+- CSS-12
+- MSOS-25
+- IRI
+SC Melyik szoftvert használták mindkét (rekreációs és cyberchondria) kutatásban az elemzéshez?
+* SPSS 28.0
+- R 4.2
+- Stata 17
+- JASP
+MC Melyek a Rekreációs Sport Jóllét Skála (RSWBS) dimenziói?
+* fizikai és mentális egészség
+* élettel való elégedettség
+* családi működés
+* pozitív érzelmek
+- versenyszorongás
+- gamesmanship
+MC Milyen statisztikai módszereket alkalmaztak a rekreációs jóllét kutatásban?
+* leíró statisztika
+* t-próba
+* ANOVA
+* korreláció
+- faktoranalízis Varimax rotációval
+MC Mely statisztikai próbákat alkalmazták a cyberchondria vizsgálatban?
+* Kolmogorov–Szmirnov-próba
+* Mann–Whitney-próba
+* Spearman-féle korreláció
+- ANOVA
+- khí-négyzet próba
+FILL A rekreációs jóllét kutatás típusa [kvantitatív, keresztmetszeti|kvalitatív, longitudinális|kísérleti]; a szignifikanciaszint p < [0,05|0,01|0,10].
+FILL Az RSWBS faktorainak megbízhatósága [0,75 és 0,89|0,50 és 0,60|0,90 és 0,99] között alakult; a megerősítő faktoranalízis RMSEA értéke [0,069|0,988|0,915].
+FILL Az egyedül sportolók [magasabb|alacsonyabb] fizikai–mentális jólléti értékeket mutattak, mint a [társaságban|versenyszerűen|egyáltalán nem] sportolók.
+FILL A cyberchondria vizsgálat online adatfelvétele [2025 október – 2026 február|2024 tavasz|2022 február–március] között zajlott; a CSS-12 Cronbach-α értéke [0,906|0,915|0,772].
+FILL A cyberchondria kutatás H2 hipotézise szerint az [alacsonyabb|magasabb] szubjektív jóllét és a [rosszabb|jobb] önértékelt egészségi állapot magasabb cyberchondria-értékkel társul.
