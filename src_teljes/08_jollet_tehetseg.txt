@@ -1,0 +1,129 @@
+# Teljes tananyag PDF – rekreációs sport jóllét kutatás (az 1. diasor végén), vitakérdések
+@topic Rekreációs sport jóllét kutatás
+TF+ A kutatás kiindulópontja, hogy a rekreációs tevékenységek nemcsak fizikai, hanem mentális és szociális szinten is hatnak a jóllétre.
+TF+ A Rekreációs sport jóllét skála (RSWBS) Pi és mtsai (2022) nevéhez fűződik.
+TF+ Az RSWBS célja a rekreációs tevékenység során megélt jóllét mérése.
+TF- A kutatás kvalitatív, longitudinális vizsgálat volt.
+> Kvantitatív, keresztmetszeti vizsgálat volt.
+TF+ A mintavétel egyszeri, nem véletlenszerű kényelmi mintavétel volt.
+TF- A mintában a nők voltak többségben.
+> Férfi 66%, nő 34%.
+TF+ A beválasztási kritérium a felsőoktatásban aktív jogviszonnyal rendelkező hallgatói státusz volt.
+TF+ Az eredmények szerint az idősebb válaszadók enyhén kedvezőbb jólléti mutatókkal rendelkeznek.
+TF+ A családi támogatás a családi működéssel mutatta a legerősebb kapcsolatot (r = 0,560).
+SC Hány fős volt a rekreációs sport jóllét kutatás mintája?
+* N = 257
+- N = 2090
+- N = 991
+- N = 100
+SC Mennyi volt a skála teljes Cronbach-alfa értéke?
+* 0,915
+- 0,777
+- 0,772
+- 0,560
+SC Mekkora volt az RMSEA értéke a megerősítő faktorelemzésben?
+* 0,069
+- 0,988
+- 0,915
+- 0,560
+SC Mi volt a válaszadók átlagéletkora?
+* 21 év
+- 20,9 év
+- 23,6 év
+- 17,96 év
+SC Melyik dimenzió példaállítása: „A szabadidősport fokozhatja a családi együttléteket”?
+* Családi működés
+- Pozitív érzelmek
+- Élettel való elégedettség
+- Fizikai és mentális egészség
+SC Melyik dimenzió példaállítása: „A szabadidősport segíthet csökkenteni a mindennapi stresszt”?
+* Élettel való elégedettség
+- Családi működés
+- Pozitív érzelmek
+- Fizikai és mentális egészség
+SC Melyik dimenzió példaállítása: „A szabadidősporttól csökkenhet a fizikai fájdalom”?
+* Fizikai és mentális egészség
+- Pozitív érzelmek
+- Élettel való elégedettség
+- Családi működés
+MC Melyek az RSWBS dimenziói?
+* fizikai és mentális egészség
+* élettel való elégedettség
+* családi működés
+* pozitív érzelmek
+- győzelem fontossága
+MC Milyen statisztikai módszereket alkalmaztak?
+* leíró statisztika
+* t-próba
+* ANOVA
+* korreláció
+- faktorelemzés Varimax rotációval
+MC Milyen szoftvereket használtak?
+* Microsoft Excel 2016
+* SPSS 28.0
+- R
+- Stata
+FILL A validálás során [kétszeres vakfordítást|egyszeri fordítást] végeztek anyanyelvi fordítóval, az egyes faktorok alfa-értékei [0,75 és 0,89|0,50 és 0,60] között alakultak.
+FILL A családi támogatás a pozitív érzelmekkel [r = 0,336|r = 0,560|r = 0,123], az élettel való elégedettséggel [r = 0,282|r = 0,214] erősségű kapcsolatot mutatott.
+FILL A kutatás helye [online felület|iskolai tanterem|sportklub], ideje [2026|2016|2022].
+
+@topic A sporttehetség tervrajza és vitakérdések
+TF+ A tananyag vitakérdései között szerepel: a szigorú nevelés jobbá teszi-e a gyermeket?
+TF+ A tananyag vitakérdései között szerepel: a versengés segíti vagy hátráltatja a gyermek fejlődését?
+TF+ A tananyag vitakérdései között szerepel: a játék ugyanolyan fontos része-e a nevelésnek, mint a tanulás?
+TF- A tehetségtervrajz szerint a genetika önmagában elegendő a csúcsteljesítményhez.
+TF+ A „Bajnoknak születni kell!” a tervrajz szerint mítosz, nem a tehetség valósága.
+TF+ A tervrajz szerint a tehetség biológiai, pszichológiai és társadalmi faktorok komplex rendszere.
+TF+ Renzulli klasszikus modelljében a környezetnek nincs szerepe.
+TF+ Gagné modelljének újítása a veleszületett és szerzett tehetség megkülönböztetése és a 10%-os szabály.
+TF- Mönks és Knoers modelljében kizárólag a belső tényezők számítanak.
+> Mönks és Knoers újítása épp a „szociális háromszög” (család, iskola, kortársak).
+TF+ Piirto modelljében a környezet „napfényként” ható aspektus.
+TF+ Czeizel sorsfaktora a tehetségvesztés okait is beemeli.
+TF+ A HERITAGE ikerkutatások szerint a genetika meghatározza a testmagasságot, az izomrost-összetételt és az ízületi mozgékonyságot.
+TF- A normaorientált szemlélet szerint az osztályelső teljesítménye nemzetközi szinten is biztosan kiemelkedő.
+TF+ Heller modelljében a sportoló saját fejlesztési folyamatának aktív tervezője.
+SC Melyik Czeizel-sorstípusba tartozik a szegénység, a rossz iskola, a háború vagy az inkompetens edző?
+* Társadalmi sors
+- Biológiai sors
+- Önsorsrontás
+- Genetikai sors
+SC Melyik Czeizel-sorstípus befolyásolható közvetlenül az edző/pedagógus értékközvetítésével?
+* Önsorsrontás
+- Biológiai sors
+- Társadalmi sors
+- Mindhárom egyformán
+SC Mi a tervrajz szerint a pedagógusok és edzők valódi feladata?
+* Az adottságok folyamatos transzformálása kompetenciává
+- Kizárólag a tehetségek szelekciója
+- A genetikai adottságok mérése
+- A sportolók rangsorolása
+SC Melyik modell tekinti a környezetet „szűrő és támogató közegnek”, fókuszában a tanítási tér és a moderátorok?
+* Heller
+- Renzulli
+- Piirto
+- Gagné
+SC Hány belső és külső tényezőt integrált Czeizel modellje?
+* 4 belső + 4 külső
+- 3 belső + 3 külső
+- 2 belső + 4 külső
+- 5 belső + 5 külső
+MC Melyek a tehetségkibontakozás „modern trifektájának” elemei?
+* veleszületett adottságok (genetika)
+* környezeti támogatás
+* célirányos gyakorlás
+- a sorsfaktor
+MC Melyek Czeizel sorsfaktorának típusai?
+* biológiai sors
+* társadalmi sors
+* önsorsrontás
+- edzői sors
+- genetikai determinizmus
+MC Mely téves feltételezéseket cáfol a tervrajz?
+* a genetikai determinizmust („kizárólag a jó géneken múlik”)
+* a környezeti mindenhatóságot („botlábú gyerekből is csúcsfocista”)
+- a genetika és környezet kölcsönhatását
+- a célirányos fejlesztés fontosságát
+FILL A sporttehetség nem [statikus állapot|dinamikus folyamat], amit meg kell találni, hanem [dinamikus folyamat|statikus állapot], amit fel kell építeni.
+FILL A versenysportban elengedhetetlen az [objektív, nemzetközi szintű kritériumérték|osztályon belüli összehasonlítás|szubjektív edzői vélemény].
+FILL Ma már nem „[vagy-vagy|is-is]” a kérdés: a kutatások fókusza a genetika és a környezet [kölcsönhatására|szétválasztására] tolódott.

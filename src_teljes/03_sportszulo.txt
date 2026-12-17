@@ -1,0 +1,155 @@
+# Teljes tananyag PDF – 2. Mit jelent sportszülőnek lenni?
+@topic Sportszülőség, konfliktusok, stressz
+TF+ A gyermek egyik célja a sportban, hogy a tevékenység szórakoztató legyen.
+TF+ A gyermek céljai között szerepel, hogy egy valódi csoporthoz tartozzon.
+TF+ A szülő céljai között megjelenhet, hogy a professzionális sport megélhetést biztosít.
+TF+ A tananyag szerint nagyobb elvárás nagyobb bevonódással jár.
+TF+ A szülői stressz egyik jellemzője: idővel növekvő terhek, de csökkenő részvétel.
+TF+ A szülők stresszt élhetnek át a gyermek sportkarrierjének végén is (pl. önhibáztatás).
+TF- Kovács Krisztina sportszülő-felmérésében egyéni sportágak szülei vettek részt.
+> A 991 fős minta csapatsportok szüleiből állt.
+TF+ A tananyag szerint 21 éves korig három szakasz van: a szülő bevonódik, de egyre inkább háttérbe szorul.
+TF+ Kovács és mtsai (2019) szerint a feladatorientált sportolók hosszabban maradnak bent a sportban.
+TF- Kovács és mtsai (2019) szerint az edzői támogatás hatása a már eredményes, tapasztalt versenyzőknél a legerősebb.
+> A kapcsolat kezdőknél, versenyeredmények előtt a legerősebb.
+TF+ Görög (2018) vizsgálata felnőtt női labdarúgókra (NB1 és NB2) irányult.
+TF+ A „hibáztató sportszülő” a figyelmet a gyermeke hibáiról más játékosokra tereli, és megosztja a csapatot.
+TF+ A lelátóról „edzősködő” szülő aláássa az edzőt és zavarba hozza a játékosokat.
+TF+ Az ordítozó szülő azt mutatja a gyerekeknek, hogy a játék közbeni hibázás nem elfogadható.
+TF- A tanácsok szerint a szülő minden versenyt előre latolgasson a gyermekével.
+TF+ A tanácsok szerint a csapatverseny stratégiája és a versenyzés taktikája tabu téma a szülő és az edző között.
+TF+ A tanácsok szerint a szülő ne próbálja megoldani gyermeke összes problémáját.
+TF+ Az egészséges versenyzésben az ellenfél partner, a dekompetícióban ellenség.
+TF- A dekompetícióban a motiváció elsősorban belső (a tevékenység szeretete).
+TF+ A Harwood és Knight (2015) modell szerint a sportszülőség tanulható kompetencia (sport parenting expertise).
+TF+ A Côté-modell befektetési szakaszában (15+) a szülő fokozatosan hátralép és támogatja az autonómiát.
+TF+ A sportszülőség-kutatás második korszakában megjelent a „reverse socialization”: a gyermek is hat a szülőre.
+SC Hány fős volt Kovács Krisztina sportszülő-felmérése?
+* 991 fő
+- 100 fő
+- 257 fő
+- 2090 fő
+SC Hány főt vizsgált Görög (2018) a női labdarúgók körében?
+* 100 főt
+- 991 főt
+- 762 főt
+- 40 főt
+SC Melyik sportszülő-típus célja a gyermek jobb pozíciója?
+* Politikus sportszülő
+- Hibáztató sportszülő
+- Ordítozó sportszülő
+- Kifogáskereső sportszülő
+SC Melyik sportszülő-típusnál változik negatív irányba a gyermek mentalitása, és kérdésessé válik a felelősségvállalás?
+* A kifogáskereső
+- A politikus
+- A lelátóról edzősködő
+- Az ordítozó
+SC Mit tanácsol a tananyag a dicséretről?
+* Dicsérje azért, amiért versenyzett, ne az elért eredményért
+- Csak a győzelemért dicsérje
+- Soha ne dicsérje, mert elkényezteti
+- Az eredmény alapján jutalmazza pénzzel
+SC Mit tanácsol a tananyag, ha a gyermek a kispadon ül?
+* Onnan szurkoljon, és ha keveset játszik, akkor is tegye a legjobban
+- A szülő beszéljen az edzővel több játékidőért
+- Váltson klubot
+- Hagyja abba a sportot
+SC Melyik állítás szerepel az első szülői tanácsok között?
+* A sport a gyermeke kalandja, nem az Öné
+- A gyermekéből biztosan olimpiai bajnok lesz
+- A szülő ismeri legjobban a gyermek tudását
+- Az edzővel minél szorosabb kapcsolat több játékpercet hoz
+SC Melyik a sportszülőség-kutatás első korszaka (Dorsch és mtsai, 2021)?
+* 1968–1981: Szocializáció
+- 1982–1998: Hatás
+- 1999–2020: Kapcsolat és fejlődés
+- 2020-as évek: Kompetencia és képzés
+SC Melyik kutatási korszakhoz köthető az Achievement Goal Theory és a versenyszorongás vizsgálata?
+* 1982–1998: Hatás
+- 1968–1981: Szocializáció
+- 1999–2020: Kapcsolat és fejlődés
+- 2020-as évek: Kompetencia és képzés
+SC Melyik kutatási korszakhoz köthető a szülő–sportoló–edző hármas és a Self-Determination Theory?
+* 1999–2020: Kapcsolat és fejlődés
+- 1968–1981: Szocializáció
+- 1982–1998: Hatás
+- 2020-as évek: Kompetencia és képzés
+SC Melyik elmélet kötődik az első (szocializációs) kutatási korszakhoz?
+* Bandura szociális tanuláselmélete
+- Self-Determination Theory
+- Achievement Goal Theory
+- Côté-modell
+SC Melyik nevelési stílus a hatékony Harwood és Knight szerint?
+* Autonómiát támogató, következetes (authoritative)
+- Autoriter (túlzott kontroll)
+- Megengedő (kevés határ)
+- Elhanyagoló (alacsony bevonódás)
+SC A Côté-modell melyik szakaszára jellemző a sokféle sport és a játék (6–12 év)?
+* Sampling (mintavételi szakasz)
+- Specializing (specializációs szakasz)
+- Investment (befektetési szakasz)
+- Recreation (rekreációs szakasz)
+SC A Côté-modellben melyik szakasz a 12–15 év (fókuszálás, elköteleződés)?
+* Specializing
+- Sampling
+- Investment
+- Maintenance
+SC Az egészséges versenyzésben ki a játékvezető?
+* Fontos, megbecsült szereplő
+- A győzelmet akadályozó személy
+- Az ellenfél szövetségese
+- Lényegtelen szereplő
+MC Mely szinteken jelenik meg a szülői bevonódás a tananyag szerint?
+* érzelmek szintjén
+* tudatosság szintjén
+* viselkedésben
+* kapcsolatok szintjén
+- genetikai szinten
+MC Mely szerepeket tölti be a szülő a folyamatban?
+* élmények biztosítója
+* érzelmi és információs támasz
+* anyagi támasz
+* szerepmodell, az élmények értelmezője
+- játékvezető
+MC Mi tartozik a szülők szerepköréhez?
+* sportág kiválasztása
+* autonómiát támogató szülői stílus
+* sport–család–iskola egyensúly megtalálása
+* hatékony kapcsolattartás a sportkörnyezet fontos személyeivel
+- a csapat taktikájának meghatározása
+MC Mely stresszorokat vizsgálta Kovács Krisztina sportszülő-felmérése?
+* szülői énkép
+* klubra/egyesületre vonatkozó stresszorok
+* a gyermek fejlődésére vonatkozó stresszorok
+* családra ható tényezők és mérkőzésekre vonatkozó stresszorok
+- az edző fizetésére vonatkozó stresszorok
+MC Mi okozhat stresszt a szülőnek a mérkőzéseken és versenyeken?
+* a gyermek érzelmeinek kezelése
+* más szülők viselkedése
+* a játékvezetés
+* a kiválasztás és a kispad
+- az edzésnaptár hiánya
+MC Mi jellemzi a dekompetíciót?
+* egydimenziós célok (dominancia, felsőbbrendűség)
+* a siker mások legyőzése
+* a szabályok tudatos áthágása a győzelem érdekében
+* negatív érzelmek dominálnak
+- a folyamat áll a középpontban
+MC Mely területek szerepelnek Harwood és Knight (2015) sportszülői kompetencia-modelljében?
+* megfelelő sportolási lehetőség és támogatás
+* megfelelő nevelési stílus
+* a verseny érzelmi terheinek kezelése
+* kapcsolatok kezelése
+- a sportoló edzéstervének megírása
+MC A sportszülői támogatás mely formáit említi a kompetencia-modell első területe?
+* kézzelfogható (szállítás, felszerelés, költség)
+* információs
+* érzelmi
+* realisztikus elvárások
+- taktikai utasítás a pálya széléről
+FILL Kovács és mtsai (2019) szerint a szülői támogatás és a feladatorientáció kapcsolata annál erősebb, minél [kevesebb|több] a heti edzésszám; a feladatorientált sportoló [hosszabban|rövidebben] marad bent a sportban.
+FILL Görög (2018) azt vizsgálta, hogy az önbizalom az [edzői (NB1)|szülői (NB1)] vagy a [szülői (NB2)|edzői (NB2)] autonómiatámogatással mutat kapcsolatot.
+FILL A szülői tanácsok szerint nagyon [valószínűtlen|valószínű], hogy a gyermek olimpiai bajnok lesz, és a szülő [bízza gyermekét az edzőre|vegye át az edző szerepét].
+FILL A gyermek annyi energiát fektessen a sportba, amennyit [szeretne|a szülő elvár]; se [többet|kevesebbet] ne erőltessünk rá, se kevesebbet ne akarjunk.
+FILL Az egészséges versenyzés motivációja [intrinzik|extrinzik], a siker mércéje az [egyéni legjobb teljesítmény|ellenfél legyőzése].
+FILL Harwood és Knight szerint az [autoriter|engedékeny] stílus túlzott kontrollal, a [megengedő|autoriter] kevés határral jár.

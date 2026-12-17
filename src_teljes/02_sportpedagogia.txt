@@ -1,0 +1,120 @@
+# Teljes tananyag PDF – 1. diasor második fele: sporttudomány és sportpedagógia
+@topic Sportpedagógia – a teljesítmény és a személyiség fejlesztése
+TF+ A sportpedagógia a neveléstudomány és a sporttudomány metszetében helyezkedik el.
+TF+ A sportpedagógia tárgya a sportoló tevékenységének vizsgálata pedagógiai nézőpontból, a teljesítménynövelés aspektusából.
+TF- A sportpedagógia célja kizárólag a fizikai teljesítmény mérése.
+TF+ A sportpedagógia feladata a sportoló felkészítésében érvényesülő pedagógiai törvényszerűségek feltárása.
+TF+ A sport az azonnali visszajelzés terepe: a legkisebb részteljesítmény is azonnal minősíti a magatartás eredményességét.
+TF- Az edzőnek közvetlen feladata a hazafias nevelés.
+> Nem közvetlen feladata, de ő teremti meg azt a mikrokörnyezetet, amelyben ez megvalósulhat.
+TF+ Az edző hazafias nevelő hatásának feltétele a hazára vonatkozó gazdag ismeretrendszer és a személyes példamutatás.
+TF+ Az élsport célja a sportág csúcsteljesítményének túlszárnyalása.
+TF- Az általános sportban a személyiségtényezők maximális és teljes körű igénybevétele jellemző.
+> Ez az élsportra jellemző; az általános sportban mérsékelt a pszichikai és fizikai terhelés.
+TF+ Az élsportoló sikeréhsége motivál a holtponton, de pedagógiai mederbe terelés nélkül túlzott agresszióhoz vezethet.
+TF+ Az edzői eszköztárban a megelőzés proaktív, a kezelés reaktív.
+TF+ Vereség után a tananyag a hibáztatás helyett objektív (pl. videós) elemzést javasol.
+TF+ A tananyag szerint a sportolás nem pótolja a pedagógiai folyamatot, hanem maga válik pedagógiai folyamattá.
+TF- A csapaton belüli széthúzás a tananyag szerint nem befolyásolja a teljesítményt.
+SC Melyik NEM a sport négy nevelési alappillére (funkciója) közül?
+* Gazdasági funkció
+- Erkölcsi funkció
+- Magatartásformáló funkció
+- Szocializációs funkció
+SC Melyik a sport negyedik nevelési funkciója az erkölcsi, magatartásformáló és szocializációs mellett?
+* Munkáltató funkció
+- Szórakoztató funkció
+- Gazdasági funkció
+- Egészségügyi funkció
+SC Ki mondta: „A sport az emberi lélekbe az intellektus és erkölcs számos csíráját plántálja”?
+* Coubertin (1936)
+- Heller Ágnes (1970)
+- Thomas Arnold
+- Platón
+SC Melyik szerzőtől származik: „A mindennapi életben az egész ember vesz részt”?
+* Heller Ágnes (1970)
+- Coubertin (1936)
+- Comenius
+- Kovács Krisztina
+SC Mi a sporttevékenység struktúrájának három eleme?
+* Cél, folyamat, eredmény
+- Edző, sportoló, szülő
+- Fej, szív, kéz
+- Megelőzés, kezelés, transzfer
+SC Melyik példa illusztrálja a tananyagban a „hidegvért” és az azonnali visszajelzést?
+* A tornász leesik a szerről, és azonnal visszaáll
+- A csapat közösen főz az edzőtáborban
+- A himnusz szól a világversenyen
+- Az edző videón elemzi a vereséget
+SC Melyik példa illusztrálja a tananyagban a csapatkohéziót?
+* Edzőtábori közös főzés, avatási rituálé
+- Himnusz a világversenyen
+- Tornász visszaáll a szerre
+- Bírói hibák modellezése a döntő előtt
+SC Melyik edzői eszköz a „modellezés”?
+* A versenyek várható nehéz helyzeteinek előzetes elemzése
+- A sikerigény átvitele a tanulásra
+- A versenyek közös utólagos elemzése
+- A helyes viselkedés kudarc esetén
+SC Melyik edzői eszköz része a „transzfer”?
+* A sikerigény átvitele más területekre (pl. tanulás)
+- A reális önismeret kialakítása
+- A reális követelmények kitűzése
+- A nehéz helyzetek előzetes modellezése
+SC A sportpedagógia és a neveléstudomány kapcsolatában melyik pont szól a társadalmi alkalmazkodóképesség fejlődéséről?
+* Szocializáció
+- Értékteremtés
+- Egészség és kultúra
+- Versenyképesség
+SC A sportpedagógia és a neveléstudomány kapcsolatában melyik pont szól a civilizációs rivalizáció által megkívánt teljesítőképességről?
+* Versenyképesség
+- Szocializáció
+- Értékteremtés
+- Egészség és kultúra
+MC Mely tulajdonságok tartoznak az élsportoló személyiségprofiljához?
+* tetterő és harckészség
+* sikeréhség és élménykeresés
+* akaraterő és fegyelmezettség
+* bátorság és önbizalom
+- közöny a teljesítmény iránt
+MC Melyek a személyiség „kétélű kardjának” kockázatai?
+* túlzott önértékelés és érvényesülni akarás
+* agresszivitás, harci/opponáló kedv
+* önfejűség, ellenállási törekvés
+- kiváló alkalmazkodóképesség
+- kontaktusérzékenység
+MC Melyek a személyiség „kétélű kardjának” pozitívumai?
+* kiváló alkalmazkodóképesség
+* kontaktusérzékenység
+* magas affektivitás
+- önfejűség
+- túlzott önértékelés
+MC Melyek a konfliktusok és a stressz forrásai a sportban a tananyag szerint?
+* a sportolói szerepkör és a sportpolitika nyomása
+* az igényszint és a valós teljesítmény ellentmondása
+* a siker és kudarc szubjektív és objektív megítélése
+* a csapaton belüli széthúzás
+- a túl kevés verseny
+MC Mi tartozik az edzői eszköztár megelőző (proaktív) részéhez?
+* önismeret
+* célkitűzés
+* modellezés
+- értékelés
+- transzfer és rendezés
+MC Mi tartozik az edzői eszköztár kezelő (reaktív) részéhez?
+* értékelés
+* viselkedéskultúra
+* transzfer és rendezés
+- modellezés
+- célkitűzés
+MC Mi jellemzi a szocializációt és közösségépítést a csapat szintjén?
+* szabályokhoz kötöttség
+* összetartozás, egymásrautaltság
+* közös célkitűzések
+- a teljesítmény határozza meg a helyet a közösségben
+- a hagyományok hosszú távú kiépítése
+FILL Az általános sport célja a [játék, rekreáció, egészségmegőrzés|csúcsteljesítmény túlszárnyalása], fejlesztése [spontánabb, szabad célú|maximális hatásfokú, tervszerű] elemekre épül.
+FILL A sporttevékenység háttérdimenziói: az [életvitel|edzésterv|sportág], a személyiségstruktúra és a [társadalmi valóság|versenynaptár|genetika].
+FILL A sportoló hazafias nevelésében fontos a [történelmi gyökerek|edzésmódszerek|versenyeredmények] átélése és a [helytállás nehéz küzdelmekben|győzelem minden áron|egyéni érvényesülés].
+FILL A tananyag szerint a sportpedagógus nem csupán [fizikai teljesítményt mér|edzéstervet ír], hanem a [személyiség struktúráját|versenynaptárt|sportágat] építi.
+FILL Az egyén szintjén a [teljesítmény|vagyon|életkor] határozza meg a közösségben elfoglalt helyzetet; a hagyomány szintjén a hagyományok [hosszú távú kiépítése és ápolása|elutasítása] a cél.

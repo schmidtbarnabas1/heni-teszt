@@ -1,0 +1,161 @@
+# Teljes tananyag PDF – 5. Hideg Gabriella: Fair play, sportszerűség és csalás iránti attitűd vizsgálatok – irodalmi áttekintés
+@topic Fair play attitűd-vizsgálatok – irodalmi áttekintés (Hideg)
+TF+ A szerző szerint a sport etikai kérdései közül különös figyelmet kell fordítani a két végletre: a fair play-re és a doppingra.
+TF+ A hazai doppingkutatások elsősorban orvosbiológiai szempontból foglalkoznak a tiltott szerek egészségkárosító hatásaival.
+TF+ A tanulmány szerint a sportszerűtlen magatartás elterjedésének egyik lehetséges oka a technika rohamos fejlődése.
+TF+ Shakespeare a „fair play” kifejezést a János király című drámájában használta.
+TF+ A Financial Fair Play (FFP) intézményét az európai futballklubok szabályozására vezették be.
+TF+ A Financial Fair Play újabb egyenlőtlenséghez vezetett, pl. lehetetlenné tette a kisebb bajnokságok felzárkózását.
+TF+ A gamesmanship olyan magatartás, amely nem sérti a szabályokat, de azok végső határán mozog.
+TF- A tanulmány beválasztási kritériumai között szerepelt, hogy konferencia-előadás absztraktja is elfogadható.
+> Az absztrakt és a konferencia-előadás kizáró tényező volt.
+TF+ A Matarkán talált „fair play” cikkek egyike sem felelt meg a beválasztási feltételeknek.
+TF+ Boixadós (1995) vizsgálatában mindkét nem a győzelem fontosságát tartotta a legkevésbé fontosnak.
+TF- Boixadós (1995) vizsgálatában a lányoknak az élményszerűség, a fiúknak a fair play volt a legfontosabb.
+> Fordítva: a fiúknak az élményszerűség, a lányoknak a fair play.
+TF+ Palou (2019) programja után a nők a durva játék és csalás elfogadása alskálán magasabb értéket értek el, mint a program elején.
+TF+ Az FPPEQ két proszociális és két antiszociális dimenziót különböztet meg.
+TF+ Mirzeoğlu (2015) szerint a férfiakra jellemzőbb a csalás és a gamesmanship elfogadása, mint a nőkre.
+TF- Mirzeoğlu (2015) szerint a középiskolásokra jellemzőbb a csalás, mint az általános iskolásokra.
+> Fordítva: a középiskolások alacsonyabb pontszámot értek el a csalás alskálán.
+TF+ Hassandra és mtsai (2007) programjában minden óra 3–5 perces bevezető beszélgetéssel kezdődött.
+TF+ Palou és mtsai (2019) szerint a fiatal sportolók a gamesmanship-et fokozatosan elfogadják, különösen a labdarúgásban.
+TF+ Palou és mtsai (2019) szerint a gamesmanship, a csalás és a kemény játék pozitívan korrelált a győzelem faktorral, de negatívan a szórakozással.
+TF+ A tanulmány következtetése szerint nincsenek sportágspecifikus erkölcsi értékek, csak sportmorális értékek.
+TF+ A tanulmány szerint az idősebbek hajlamosabbak a csalásra, mint a fiatalabbak.
+TF+ Az MSOS-25 török adaptációja szerint a nők jobban teljesítettek minden alskálán.
+TF+ Az összegzés szerint az extrovertált személyiségek sportszerűbb viselkedést mutatnak.
+SC Mi a gamesmanship magyar megfelelője a tanulmányban?
+* Etikátlan magatartás
+- Csalás
+- Durva játék
+- Sportszerűség
+SC Mikor zajlott a szakirodalmi keresés?
+* 2022. február–március
+- 2017. április
+- 2024 tavaszán
+- 2019. augusztus
+SC Hány találatot adott a Google Scholar a kulcsszavas szűkítés után?
+* 1700
+- 592
+- 369
+- 26
+SC Hány cikket tanulmányoztak a kizárások után (Google Scholar)?
+* 369
+- 223
+- 592
+- 11
+SC Hány tanulmányt mutat be a dolgozat az eredmények részben?
+* 11
+- 22
+- 369
+- 4
+SC Melyik két magyar adatbázist használták először?
+* Matarka és MTMT
+- PubMed és Scopus
+- Google Scholar és ERIC
+- EBSCO és Web of Science
+SC Hány alskálája volt Boixadós (1995) eredeti Fair Play Attitűd Skálájának (EAF-C) a tanulmány szerint?
+* Öt
+- Három
+- Négy
+- Kettő
+SC Hány fiatal sportoló vett részt Boixadós (1995) vizsgálatában?
+* 762
+- 1097
+- 1172
+- 672
+SC Mi volt a résztvevők átlagéletkora Boixadós (1995) vizsgálatában?
+* 14,22 év
+- 17,96 év
+- 20,9 év
+- 23,6 év
+SC Hány tételből áll a Fair Play in Physical Education Questionnaire (FPPEQ)?
+* 16
+- 22
+- 25
+- 10
+SC Melyik FPPEQ-dimenzió példája: „kezet fogok az ellenfelekkel, függetlenül attól, hogy veszítek vagy nyerek”?
+* Konvenciók tisztelete
+- Csapattársak tisztelete
+- Csalás
+- Taktikai csalás
+SC Melyik FPPEQ-dimenzió példája: „próbálom felzaklatni az ellenfelet”?
+* Taktikai csalás
+- Csalás
+- Konvenciók tisztelete
+- Csapattársak tisztelete
+SC Hány fős mintán végezte Mirzeoğlu (2015) az FPPEQ török validációját?
+* 672 fő (11–18 évesek)
+- 490 fő
+- 126 fő
+- 1333 fő
+SC Hány órán vettek részt a diákok Hassandra és mtsai (2007) programjában?
+* 10 órán, heti egy alkalommal
+- 14 héten át hetente kétszer
+- 22 órán
+- 4 órán
+SC Melyik indexet töltötték ki a hallgatók Sezen-Balcikanli (2009) kurzusán?
+* Davis (1983) Interperszonális Reaktivitási Index (IRI)
+- MSOS-25
+- CDED
+- FPPEQ
+SC Ki fejlesztette ki a Csalásra való hajlam a sportban kérdőívet (CDED)?
+* Ponseti és mtsai (2012)
+- Boixadós (1995)
+- Lee és mtsai (2007)
+- Vallerand és mtsai (1997)
+SC Hány sportolót vontak be Palou és mtsai (2019) a Baleár-szigeteken (35 sportcsapat)?
+* 1172
+- 1097
+- 110
+- 762
+SC Hány csapatsportoló szerepelt Palou és mtsai (2013) motivációs légkörről szóló vizsgálatában?
+* 110 (70 fiú, 40 lány)
+- 1172
+- 762
+- 50
+SC Ki fejlesztette ki a Multidimenzionális Sportszerűségorientációs Skálát (MSOS-25)?
+* Vallerand és mtsai (1997)
+- Sezen-Balcikanli és Yildiran (2012)
+- Hassandra és mtsai (2002)
+- Davis (1983)
+SC Melyik programból finanszírozták a kutatást?
+* Magyar Állami Eötvös Ösztöndíj posztdoktori program
+- Erasmus+
+- OTKA
+- NKFIH Élvonal
+MC Melyek voltak a beválasztás kritériumai?
+* kvantitatív kutatás szerepeljen
+* kapcsolódjon a sport- és neveléstudományokhoz
+* eredeti kutatás legyen
+* online, ingyenesen elérhető legyen
+- legalább 1000 fős minta
+MC Melyek a Sezen-Balcikanli (2009) által mért IRI négy alskálája?
+* empátia
+* fantáziafelvétel
+* perspektívafelvétel
+* személyes distressz
+- győzelem fontossága
+MC Melyik kérdőíveket használták Palou és mtsai (2019) a Baleár-szigeteki vizsgálatban?
+* CDED
+* Fair Play Attitűd Skála (Boixadós)
+* ADYSQ-2 (Lee és mtsai)
+- MSOS-25
+- RSWBS
+MC Melyek az MSOS adaptált változatának dimenziói?
+* a szabályok és a tisztviselők tiszteletben tartása
+* az ellenfél tisztelete
+* a sporttársadalmi konvenciók tiszteletben tartása
+* a sportban való részvétel iránti teljes elkötelezettség
+- a győzelem fontossága
+MC Milyen témák szerepeltek a „Fair play a sportban és az oktatásban” kurzuson?
+* a fair play története
+* nemzetközi fair play szervezetek
+* empátia és fair play
+- doppingellenőrzés laboratóriumi módszerei
+FILL Palou és mtsai (2013) feltételezték, hogy az edzők és szülők által generált [ego-orientált|feladatorientált] motivációs légkör több [taktikai csalással|fair play viselkedéssel] jár.
+FILL Palou és mtsai (2019) szerint a férfiak az [antiszociális|proszociális] sportmagatartásban, a nők a [proszociális|antiszociális] sportmagatartásban értek el magasabb pontszámot.
+FILL Palou (2019) fejlesztő programja [1097|762|110] csapatsportolóval zajlott; a program a [férfiak|nők] esetében volt sikeres.
+FILL A tanulmány szerint a sportolók inkább a [taktikai csalást|nyílt csalást] részesítik előnyben a [csalással|taktikai csalással] szemben.
+FILL Kavussanu és mtsai (2002) szerint a [társadalmi környezet|genetika|sportág] erős hatással lehet a résztvevők [erkölcsi fejlődésére|testi fejlődésére].

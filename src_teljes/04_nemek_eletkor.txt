@@ -1,0 +1,131 @@
+# Teljes tananyag PDF – 3. Nemek és életkor (képként szereplő diasor)
+@topic Nemek és életkor a pedagógiában
+TF- A diasor szerint az intelligencia átlagában a férfiak rendszerszinten felülmúlják a nőket.
+TF+ A diasor szerint a nőknél nagyobb a hippokampusz.
+TF+ A diasor szerint a férfiaknál több a szürkeállomány.
+TF+ A női agy fő szervező elve a diasor szerint az empátia és az érzelemvezérelt működés.
+TF+ A férfi agy fő szervező elve a diasor szerint a rendszeralkotás, lényeglátás, problémamegoldás.
+TF- A rejtett kurrikulum a hivatalos, írott tanterv része.
+TF+ A lányokra általában jobb tanulmányi eredmények és kisebb nyílt konfliktusvágy jellemző.
+TF+ Óvodáskorban a domináns motiváció a játék.
+TF+ Óvodáskorban kerülendő a hosszú várakoztatás.
+TF- Óvodáskorban ajánlott a fiúk és lányok teljesítményét összehasonlítani.
+TF+ Kisiskoláskorban a kritikus veszély a csökkentértékűség-érzés.
+TF+ Kisiskoláskorban a csontok és inak túlterhelése tilos.
+TF+ Korai serdülőkorban a kortárscsoport veszi át az irányítást.
+TF+ A korai serdülőkori lányokra a klikkesedés és a rejtett pszichológiai rivalizálás jellemző.
+TF- Késői serdülőkorban a merev tekintélyelvűség a leghatékonyabb módszer.
+TF+ A serdülőkori esetlenség idején a motoros koordináció romlik, a teljesítmény stagnálhat.
+TF+ Ifjúkorban a kritikus veszély a krízis, a drog.
+TF+ Felnőttkorban a koordinációs képességekben nincs eltérés a nemek között.
+TF+ A felnőttkori tanulást a változástól való idegenkedés blokkolhatja.
+TF+ Időskorban a tanulás non-formális, lassabb ritmusú.
+TF- Időskorban a domináns motiváció a kortárscsoport.
+SC Melyik életszakasz a „korai serdülőkor” a diasor szerint?
+* 10–12 év
+- 7–9 év
+- 13–16 év
+- 17–24 év
+SC Melyik életszakasz a „késői serdülőkor” a diasor szerint?
+* 13–16 év
+- 10–12 év
+- 17–24 év
+- 7–9 év
+SC Melyik életkor az óvodáskor a diasor szerint?
+* 3–6 év
+- 0–3 év
+- 7–9 év
+- 4–7 év
+SC Mi a domináns motiváció ifjúkorban?
+* Önállóság
+- Játék
+- Dicséret
+- Életminőség / egészség
+SC Mi a domináns motiváció időskorban?
+* Életminőség / egészség
+- Önállóság
+- Kortárscsoport
+- Dicséret
+SC Mi a kritikus veszély időskorban?
+* Bizonytalanság
+- Baleset
+- Krízis / drog
+- Csökkentértékűség
+SC Mi az ideális pedagógia óvodáskorban?
+* Utánzás, egyéni foglalkozás
+- Önirányítás
+- Non-formális, lassabb
+- Partneri kommunikáció
+SC Mi az ideális pedagógia kisiskoláskorban?
+* Kreatív tanulás, sikerélmény
+- Önirányítás
+- Utánzás
+- Non-formális
+SC Melyik pedagógusszerep jellemző a kisgyermekkorra („A tanár birtokolja az abszolút tudást”)?
+* Irányító / Szabályalkotó
+- Konfliktuskezelő / Moderátor
+- Tanácsadó / Facilitátor
+- Demokratikus partner
+SC Mi a balesetek csúcsa kisiskoláskorban?
+* A 3. osztály
+- Az 1. osztály
+- Az 5. osztály
+- Az óvoda utolsó éve
+SC Mikor van a szellemi és produktivitási csúcs a diasor szerint?
+* 30–40 év között
+- 17–24 év között
+- 45–55 év között
+- 60 év felett
+SC Mikor romlanak az automatizált mozgások időskorban?
+* 75+ évesen
+- 55+ évesen
+- 40+ évesen
+- 65+ évesen
+SC Melyik viselkedés jellemző a korai serdülőkori fiúkra?
+* Hierarchikus csoportosulás
+- Klikkesedés
+- Kiközösítés
+- Rejtett pszichológiai rivalizálás
+SC Mit gondol tévesen a környezet a korai serdülők gyakori fáradtságáról?
+* Hogy lustaság
+- Hogy betegség
+- Hogy túledzés
+- Hogy tehetséghiány
+MC Mely életszakaszok szerepelnek a diasor életkori térképén?
+* óvodáskor, kisiskoláskor
+* korai és késői serdülőkor
+* ifjúkor, felnőttkor
+* időskor
+- csecsemőkor
+MC Mi jellemzi a kisiskolást a diasor szerint?
+* a dicséret motiválja
+* vakon bízik az oktatóban
+* szenzibilis időszak, villámgyors motoros tanulás
+- egocentrikus gondolkodás („én és a labda”)
+- a kortárscsoport irányít
+MC Mi alkalmazandó késői serdülőkorban?
+* partneri kommunikáció
+* tisztelet
+* annak elmagyarázása, hogy a koordináció romlása természetes folyamat
+- merev tekintélyelvűség
+- nyilvános összehasonlítás
+MC Mi jellemzi a felnőttkori tanulást?
+* szigorúan belső motivációjú
+* öntevékeny
+* élettapasztalaton átszűrt
+- utánzáson alapul
+- dicséretre épül
+MC Mi jellemzi a fiúkkal szembeni rejtett kurrikulumot?
+* az oktatók toleránsabbak a fokozott zajongással
+* toleránsabbak a nyílt kommunikációval
+- az oktatók szigorúbbak a nyílt kommunikációval
+- az oktatók kevesebb mozgást engednek
+FILL A nőknél a beszéd és beszédértés központja [18–23|5–8|30–40]%-kal nagyobb, és [nagyobb|kisebb] a fehérállomány aránya.
+FILL Óvodáskorban a gyermek hamar [elfárad|felpörög], de rendkívül gyorsan [regenerálódik|kifárad].
+FILL Óvodáskorban a cél a [pozitív mozgás-attitűd|versenyszellem|sportágválasztás] kialakítása, rövid, [játékba integrált|elméleti] magyarázatokkal.
+FILL Kisiskoláskorban a pedagógus adjon [„segítő” vagy felelős|büntető] szerepkört, és biztosítson folyamatos [sikerélményt|versenyhelyzetet] differenciálással.
+FILL Ifjúkorban a férfiak fizikai teljesítménye [tovább nő|stagnál], a nőké [stagnál vagy visszaesik|tovább nő].
+FILL Ifjúkorban a „meghosszabbodott kamaszkor” oka a kitolt [iskolai évek|sportpályafutás] és a családi [függés|támogatás hiánya].
+FILL Időskorban a motoros leépülés [55+|40+|75+] évesen kezdődik, de a fizikai és [intellektuális|anyagi] aktivitás radikálisan kitolja a betegségek megjelenését.
+FILL Andragógiában az irányító tanárt a [Tanácsadó|Parancsnok] és a [Demokratikus Partner|Szabályalkotó] váltja fel.
+FILL A diasor szerint a nevelés nem egy életszakasz [lezárása|kezdete], hanem [élethosszig tartó|iskolás korra korlátozott] építkezés.

@@ -195,3 +195,13 @@ select.blank.wrong { border-color: var(--bad); background: var(--bad-soft); text
   .card-actions button { flex: 1; }
   .start-row .primary { width: 100%; }
 }
+
+/* source selector */
+.seg-wrap { flex-wrap: wrap; }
+.seg button em { font-style: normal; opacity: .7; font-size: .85em; margin-left: 4px; }
+.src-tag { display: block; font-size: .75em; color: var(--muted, #888); }
+@media (max-width: 560px) {
+  .seg-wrap { display: flex; flex-direction: column; width: 100%; }
+  .seg-wrap button { border-right: 0; border-bottom: 1px solid var(--line); text-align: left; }
+  .seg-wrap button:last-child { border-bottom: 0; }
+}

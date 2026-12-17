@@ -4,6 +4,8 @@
   const DATA = window.QUIZ_DATA;
   const Q = DATA.questions;
   const TOPICS = DATA.topics;
+  const SOURCES = DATA.sources || ["Kérdések"];
+  const TOPIC_SRC = DATA.topicSource || TOPICS.map(() => 0);
   const BY_ID = new Map(Q.map((q) => [q.id, q]));
   const TYPE_LABEL = { tf: "Igaz / Hamis", single: "Egy helyes válasz", multi: "Több helyes válasz", fill: "Kiegészítés" };
   const TYPES = Object.keys(TYPE_LABEL);
@@ -21,7 +23,16 @@
   }
   function save(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) { /* private mode */ } }
   let progress = load(STORE_KEY, {}); // id -> {s: seen, c: correct, w: last answer wrong}
-  const settings = Object.assign({ topics: TOPICS.map((_, i) => i), types: TYPES.slice(), count: "25", mode: "practice" }, load(SETTINGS_KEY, {}));
+  const settings = Object.assign({ offTopics: [], types: TYPES.slice(), count: "25", mode: "practice", source: "0" }, load(SETTINGS_KEY, {}));
+  if (settings.topics && !load(SETTINGS_KEY, {}).offTopics) {
+    // older saved settings listed the checked topics; keep those choices
+    settings.offTopics = TOPICS.map((_, i) => i).filter((i) => TOPIC_SRC[i] === 0 && !settings.topics.includes(i));
+  }
+  delete settings.topics;
+  if (!(settings.source === "all" || SOURCES[+settings.source])) settings.source = "0";
+  const srcOk = (i) => settings.source === "all" || TOPIC_SRC[i] === +settings.source;
+  const visibleTopics = () => TOPICS.map((_, i) => i).filter(srcOk);
+  const srcQs = () => Q.filter((q) => srcOk(q.topic));
 
   function record(q, ok) {
     const p = progress[q.id] || { s: 0, c: 0, w: false };
@@ -32,14 +43,22 @@
 
   // ---------- setup screen ----------
   function renderSetup() {
-    $("totalLine").textContent = `${Q.length} kérdés, ${TOPICS.length} témakör. A haladásod ebben a böngészőben mentődik.`;
+    const sq = srcQs(), vt = visibleTopics();
+    $("totalLine").textContent = `${sq.length} kérdés, ${vt.length} témakör. A haladásod ebben a böngészőben mentődik.`;
     $("footCount").textContent = `${Q.length} kérdés`;
-    $("topicList").innerHTML = TOPICS.map((t, i) => {
+    $("sourceSeg").innerHTML = SOURCES.map((name, i) => {
+      const n = Q.filter((q) => TOPIC_SRC[q.topic] === i).length;
+      return `<button type="button" data-v="${i}">${esc(name)} <em>${n}</em></button>`;
+    }).join("") + (SOURCES.length > 1 ? `<button type="button" data-v="all">Mindkettő <em>${Q.length}</em></button>` : "");
+    $("sourcePanel").hidden = SOURCES.length < 2;
+    setSeg("sourceSeg", settings.source);
+    $("topicList").innerHTML = vt.map((i) => {
       const n = Q.filter((q) => q.topic === i).length;
-      return `<label class="check"><input type="checkbox" name="topic" value="${i}" ${settings.topics.includes(i) ? "checked" : ""}> <span>${esc(t)}</span><em>${n}</em></label>`;
+      const tag = settings.source === "all" ? `<small class="src-tag">${esc(SOURCES[TOPIC_SRC[i]])}</small>` : "";
+      return `<label class="check"><input type="checkbox" name="topic" value="${i}" ${settings.offTopics.includes(i) ? "" : "checked"}> <span>${esc(TOPICS[i])}${tag}</span><em>${n}</em></label>`;
     }).join("");
     $("typeList").innerHTML = TYPES.map((t) => {
-      const n = Q.filter((q) => q.type === t).length;
+      const n = sq.filter((q) => q.type === t).length;
       return `<label class="check chip"><input type="checkbox" name="type" value="${t}" ${settings.types.includes(t) ? "checked" : ""}> <span>${TYPE_LABEL[t]}</span><em>${n}</em></label>`;
     }).join("");
     setSeg("countSeg", settings.count);
@@ -54,14 +73,18 @@
     $(id).querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.v === v));
   }
   function readSettings() {
-    settings.topics = [...document.querySelectorAll("input[name=topic]:checked")].map((i) => +i.value);
+    document.querySelectorAll("input[name=topic]").forEach((i) => {
+      const v = +i.value, off = settings.offTopics.includes(v);
+      if (i.checked && off) settings.offTopics = settings.offTopics.filter((x) => x !== v);
+      if (!i.checked && !off) settings.offTopics.push(v);
+    });
     settings.types = [...document.querySelectorAll("input[name=type]:checked")].map((i) => i.value);
     save(SETTINGS_KEY, settings);
   }
   function currentPool() {
     readSettings();
     const onlyWrong = $("onlyWrong").checked, onlyNew = $("onlyNew").checked;
-    return Q.filter((q) => settings.topics.includes(q.topic) && settings.types.includes(q.type)
+    return Q.filter((q) => srcOk(q.topic) && !settings.offTopics.includes(q.topic) && settings.types.includes(q.type)
       && (!onlyWrong || (progress[q.id] && progress[q.id].w))
       && (!onlyNew || !progress[q.id]));
   }
@@ -77,7 +100,8 @@
       : "A válaszokat csak a végén értékeljük, közben vissza is lapozhatsz.";
   }
   function renderProgressTable() {
-    const rows = TOPICS.map((t, i) => {
+    const rows = visibleTopics().map((i) => {
+      const t = TOPICS[i];
       const qs = Q.filter((q) => q.topic === i);
       const seen = qs.filter((q) => progress[q.id]);
       const tries = seen.reduce((a, q) => a + progress[q.id].s, 0);
@@ -326,6 +350,7 @@
       const id = seg.parentElement.id;
       if (id === "countSeg") settings.count = seg.dataset.v;
       if (id === "modeSeg") { settings.mode = seg.dataset.v; updateModeHint(); }
+      if (id === "sourceSeg") { readSettings(); settings.source = seg.dataset.v; save(SETTINGS_KEY, settings); renderSetup(); return; }
       setSeg(id, seg.dataset.v); save(SETTINGS_KEY, settings); updatePool();
       return;
     }

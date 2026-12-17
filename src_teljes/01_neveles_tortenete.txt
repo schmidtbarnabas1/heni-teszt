@@ -1,0 +1,225 @@
+# Teljes tananyag PDF – 1. A sportpedagógia evolúciója (nevelés története)
+@topic A nevelés története a kezdetektől a 20. századig
+TF+ Az előember korában szervezett oktatás nem létezett, a hagyományőrzés és az asszimilációs funkció dominált.
+TF+ Az ősközösségekben a gyermekek nevelésének módszere a játékos keretek közötti utánzás volt.
+TF- Az ausztrál őslakosoknál szigorú testi fegyelmezés volt jellemző.
+> A tananyag szerint Ausztráliában „természetes büntetés” volt, fegyelmezés nem.
+TF+ Az indiánoknál büntetésként a gyermeket rövid időre kizárták a törzsből.
+TF+ A beavatás (iniciáció) során a fiúknak bizonyítaniuk kellett, hogy a törzs teljes értékű tagjai.
+TF- A beavatás csak fizikai erőpróbákból állt, a törzs története és mondavilága nem volt része.
+TF+ Az intézményes nevelés kezdeti formájában a fiatalokat elkülönítették, felkészítő táborba vitték.
+TF+ A folyammenti kultúrákban a legnagyobb tudás a papok kezében volt.
+TF+ A folyammenti kultúrákban megjelenő írásbeliség a tudásátadás alapja lett.
+TF- Az egyiptomi elemi képzés a 10–12. életévben kezdődött.
+TF+ Egyiptomban a gyermekgyilkosság tiltott volt.
+TF+ Egyiptomban a gyermekeket 3 éves korukig szoptatták.
+TF+ Az ókori Rómában 7 éves korig az anya volt a gyermek nevelője.
+TF+ Rómában a fiatalok 17 éves koruktól szavazhattak.
+TF- A római grammatika iskolában szónoki képességet és politikát tanultak.
+> Ez a retorika iskola volt; a grammatika iskolában a 11–12 éves fiúk költészetet és irodalmat tanultak.
+TF+ A tananyag szerint a gyermekkép változása nem egyenes fejlődési vonal: a korszakokban egyszerre vannak jelen előrelépések és korlátok.
+TF+ Az ősi közösségekben az erőnlét nem sport volt, hanem a túlélés és a közösségi integráció feltétele.
+TF+ Spártában a lányok is edzettek, hogy erős utódokat szülhessenek.
+TF- Athénban a nevelés célja az állam katonájának kinevelése volt.
+> Ez Spárta; Athén eszménye a harmonikus polgár (kalokagathia).
+TF+ Quintilianus elutasította a megalázó testi fenyítést.
+TF+ A középkorban a gyermeket eredendő bűnnel terhelt, fegyelmezendő lénynek tekintették.
+TF+ A reneszánsz véget vetett a test megvetésének.
+TF+ Erasmus és Montaigne bírálta a mechanikus magolást és a félelemre épülő tanítást.
+TF- A jezsuita kollégiumok kerülték a versengést a tanításban.
+> Épp ellenkezőleg: a jezsuiták a strukturált versenyt, jutalmazást, csoportszervezést használták motiválásra.
+TF+ Locke szerint a gyermek tabula rasa, akit a tapasztalat formál.
+TF+ Rousseau szerint a gyermek eredendően jó.
+TF+ GutsMuths munkáját a modern testnevelés születéseként tartják számon.
+TF+ Thomas Arnold az angol public schoolokban a csapatsportokat (pl. rögbi) használta jellemnevelésre.
+TF- A reformpedagógiában a pedagógus fő szerepe az utasítás és a szigorú irányítás.
+TF+ A 20. századi reformpedagógiában a motiváció forrása elsősorban belső: a mozgás és a felfedezés öröme.
+SC Melyik ókori kultúrához kötődik az írnokképző „templomiskola” és az ékírás agyagtáblán?
+* Mezopotámia (sumérok)
+- Egyiptom
+- Spárta
+- Róma
+SC Mikor jelent meg a sumér civilizáció a tananyag szerint?
+* Kr. e. VII. évezred
+- Kr. e. II. évezred
+- Kr. e. 300
+- Kr. u. I. század
+SC Mi volt a mezopotámiai alapképzés neve?
+* „Tábla háza”
+- „Bölcsesség háza”
+- Ludus
+- Gümnaszion
+SC Mi volt a „bölcsesség háza” feladata Mezopotámiában?
+* A tradíciók tisztelete, naptárkészítés
+- Az írásjelek másolása kezdőknek
+- A katonai kiképzés
+- A testgyakorlás
+SC Mi volt az írástudók hierarchiája Mezopotámiában (alulról felfelé)?
+* Kisírnok – írnok – főírnok – királyi főjegyző
+- Írnok – kisírnok – királyi főjegyző – főírnok
+- Pap – írnok – jegyző – orvos
+- Főírnok – kisírnok – írnok – királyi főjegyző
+SC Hogyan nevezték Rómában az iskolát, ahol írni, olvasni és számolni tanultak?
+* Ludus
+- Gümnaszion
+- Agógé
+- Casa Giocosa
+SC Meddig tartott a római nemzeti-családi nevelés korszaka?
+* Kr. e. 300-ig
+- Kr. e. 146-ig
+- Kr. u. 476-ig
+- Kr. e. 753-ig
+SC Melyik római korszakra jellemző a jogi iskolák szükségessége és a birodalmi iskolák elterjedése?
+* A Kr. e. 146 utáni birodalmi korszakra
+- A Kr. e. 300-ig tartó családi nevelés korára
+- A Kr. e. 300–146 közötti korszakra
+- A középkorra
+SC Melyik NEM tartozik a négy kérdés közé, amely végigkíséri a neveléstörténeti korszakokat?
+* Milyen sportágakat űztek a korszakban?
+- Milyen képet alkottak a gyermekről?
+- Milyen emberré akarták nevelni?
+- Milyen szerepet kapott a test, a játék és a versengés?
+SC Melyik a gyermekkép-változás tananyagbeli sorrendjének utolsó eleme?
+* Aktív, autonóm tanuló
+- Iskolázott állampolgár
+- Fejleszthető egyén
+- Vallásos rend
+SC Melyik gyermekkép követi a „Vallásos rend” szakaszát?
+* Fejleszthető egyén
+- Polgár és harcos
+- Közösségi szerep
+- Aktív, autonóm tanuló
+SC Mit jelent a kalokagathia?
+* A testi szépség és az erkölcsi jóság egysége
+- Az állam feltétlen szolgálata
+- Az ősi erkölcsök tisztelete
+- A hét szabad művészet rendszere
+SC Mit jelent a római „mos maiorum”?
+* Ősi erkölcsök
+- Becsületes ember
+- Erkölcsi kiválóság
+- Tiszta lap
+SC Kinek a nevelési eszménye a „vir bonus” (becsületes ember)?
+* Quintilianus
+- Platón
+- Loyolai Ignác
+- Rousseau
+SC Kitől származik: „A túlzott testi képzés durvasághoz, a puszta zenei képzés elpuhuláshoz vezet”?
+* Platón
+- Arisztotelész
+- Quintilianus
+- Comenius
+SC Mi volt a középkori lovagi nevelés lépcsője?
+* Apród → fegyverhordozó → lovag
+- Fegyverhordozó → apród → lovag
+- Tanonc → legény → mester
+- Kisírnok → írnok → főírnok
+SC Ki alapította a mantovai Casa Giocosát?
+* Vittorino da Feltre
+- Erasmus
+- Montaigne
+- Comenius
+SC Mi a jezsuita kollégiumok egységes tanulmányi rendjének neve?
+* Ratio Studiorum
+- Orbis Sensualium Pictus
+- Emil
+- Mos maiorum
+SC Ki írta az első képes tankönyvet (Orbis Sensualium Pictus)?
+* Comenius
+- Locke
+- Pestalozzi
+- GutsMuths
+SC Kinek a nevelési célja a „gentleman” nevelése?
+* John Locke
+- Rousseau
+- Comenius
+- Herbart
+SC Mit jelent Rousseau „negatív nevelése”?
+* A környezet láthatatlan rendezését a direkt tiltás helyett
+- A büntetés rendszeres alkalmazását
+- A test teljes elhanyagolását
+- A tekintély feltétlen elfogadását
+SC Melyik hármas egység Pestalozzi nevéhez fűződik?
+* Fej, szív, kéz
+- Test, lélek, szellem
+- Cél, folyamat, eredmény
+- Gyermek, család, törzs
+SC Kinek a fogalma a „nevelő oktatás” (az ismeretátadás célja az erkölcsös jellem)?
+* Herbart
+- Dewey
+- Jahn
+- Ling
+SC Melyik pedagógiai irányzat jelszava a „learning by doing”?
+* Dewey pragmatizmusa
+- Montessori pedagógiája
+- A jezsuita pedagógia
+- A protestáns etika
+SC Melyik reformpedagógushoz köthető az euritmia (ritmikus művészeti mozgás)?
+* Steiner (Waldorf)
+- Freinet
+- Montessori
+- Dewey
+SC Kinek a programja „A gyermek százada”?
+* Ellen Key
+- Maria Montessori
+- John Dewey
+- Célestin Freinet
+SC Mi a „Muscular Christianity” lényege?
+* Testi erő, keresztény férfiasság, erkölcsi szolgálat és fair play összekapcsolása
+- A test megvetése a lélek javára
+- A katonai tornarendszer
+- A szabad, természetes mozgás a természetben
+MC Mely foglalkozások jelentek meg Mezopotámiában a Kr. e. II. évezredben a tananyag szerint?
+* énekes, zenész
+* ráolvasó, pap
+* királyi írnok, jegyző, orvos
+- edző
+- tornatanár
+MC Mit tanultak a mezopotámiai „tábla házában”?
+* írásjeleket, másolást, fordítást
+* költészetet
+* matematikát
+- vívást, lovaglást
+- euritmiát
+MC Mely folyók völgyei adtak otthont az ókori keleti öntözéses földművelésnek?
+* Nílus
+* Tigris és Eufrátesz
+* Indus és Gangesz
+* Sárga folyó
+- Duna
+MC Melyik erkölcsi értékeket sajátították el az ősközösségekben?
+* bátorság
+* segítőkészség a törzs tagjai iránt
+* az ellenség engesztelhetetlen gyűlölete
+- a hét lovagi erény
+- az önuralom a parancsolgatás helyett
+MC Mi jellemezte a középkori egyház útját a nevelésben?
+* hét szabad művészet (trivium, quadrivium)
+* szigorú memorizálás
+* a test háttérbe szorulása
+- lovaglás, vívás, vadászat
+- learning by doing
+MC Melyek a nemzeti gimnasztikák képviselői?
+* Jahn (német)
+* Ling (svéd)
+- Rousseau (francia)
+- Thomas Arnold (angol)
+MC Mi jellemzi a reformpedagógiát a 19. századi hagyományos iskolával szemben?
+* a pedagógus facilitál, környezetet teremt
+* tapasztalati, problémamegoldó tanulás
+* együttműködés, önszabályozás
+- külső motiváció (büntetés, jutalom, osztályzat)
+- mechanikus ismétlés
+MC Mely elemeket rendszerezte GutsMuths „Gimnasztika az ifjúság számára” című művében?
+* futás
+* ugrás
+* mászás
+* úszás
+- euritmia
+FILL Az egyiptomi elemi képzés [4–5|10–12|7] éves korban kezdődött, a tanulók [famulusként|lovagként|apródként] tevékenykedtek.
+FILL Rómában a Kr. e. 300-tól Kr. e. 146-ig tartó korszakban jelentek meg az első [magániskolák|egyetemek|lovagi iskolák], a grammatika iskolába [11–12|6–7|17] éves fiúk jártak.
+FILL A tananyag szerint a 17. század fordulópont: addig a [tekintély|gyermek] formálta a gyermeket, Comenius és Locke után a módszer követi a [gyermeket|tekintélyt].
+FILL Comenius elve a fokozatosság: haladás az [ismerttől az ismeretlen|ismeretlentől az ismert] felé, és az iskola legyen [félelemmentes, örömteli|szigorú, fegyelmező] műhely.
+FILL A protestáns etika ([Luther, Kálvin|Loyolai Ignác, Erasmus|Comenius, Locke]) a szorgalmat, a [rendszerességet|versengést|játékot] és az önellenőrzést hangsúlyozta.
+FILL Montessori az [előkészített környezetet|szigorú fegyelmet|versenyeztetést] és az önálló eszközhasználatot hangsúlyozta; szerinte a [finommotoros|katonai|ritmikus] mozgás az értelmi fejlődés része.
+FILL A tananyag végszava szerint a sport nevelő hatása csak akkor érvényesül, ha a fizikai teljesítmény [erkölcsi, közösségi célokkal|anyagi haszonnal|győzelemmel] és a gyermek [méltóságának tiszteletével|szigorú fegyelmezésével] társul.
